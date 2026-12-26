@@ -6,202 +6,235 @@ lang: zh
 ---
 
 {% raw %}
-> 从 59 条内容中筛选出 8 条重要资讯。
+> 从 138 条内容中筛选出 14 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [vLLM v0.36.0 新增多模型与多硬件后端](#item-tech-news-1) ⭐️ 8.0/10
-2. [Freenet 1.0 发布：Rust 与 WebAssembly 重写版](#item-tech-news-2) ⭐️ 7.0/10
-3. [《Grug Brained Developer》旧文重登 Hacker News](#item-tech-news-3) ⭐️ 7.0/10
-4. [John Baez 提出“后千禧年问题”第一篇](#item-tech-news-4) ⭐️ 7.0/10
-5. [荷兰法院下令 Meta 立即停售 AI 智能眼镜](#item-tech-news-5) ⭐️ 7.0/10
-6. [阿里研究：AI 代理难以根据会议视频完成文件编辑](#item-tech-news-6) ⭐️ 7.0/10
-7. [谷歌 DeepMind MultiVerse 基准：最强智能体成功率约 70%](#item-tech-news-7) ⭐️ 7.0/10
+1. [《The Grug Brained Developer》编程随笔在 Hacker News 再获讨论](#item-tech-news-1) ⭐️ 8.0/10
+2. [Freenet 1.0 发布：Rust 重写版](#item-tech-news-2) ⭐️ 7.0/10
+3. [Baez 谈“后千禧年问题”：AI 进展之后数学该问什么](#item-tech-news-3) ⭐️ 7.0/10
+4. [LLM“邪恶吸引子态”的提示争议](#item-tech-news-4) ⭐️ 7.0/10
+5. [ProgramBench Pro 测试 AI 代理无源码复刻开源应用](#item-tech-news-5) ⭐️ 7.0/10
+6. [FlashCUA：可实时操作电脑的开源工具包，声称速度约为 Skydive 两倍](#item-tech-news-6) ⭐️ 7.0/10
+7. [英伟达开源 nano-code2video：用代码生成可编辑 Blender 场景](#item-tech-news-7) ⭐️ 7.0/10
 
-**财经新闻**
-1. [美中延长贸易休战，特朗普将让芯片出口管制成为法律](#item-finance-news-1) ⭐️ 7.0/10
+**GitHub AI 开源热榜**
+1. [Anthropic 的 claude-code-action：在 CI 工作流中调用 Claude Code](#item-github-ai-1) ⭐️ 8.0/10
+2. [本地优先的开源 AI 会议记事本 anarlog 本周新增 4,169 star](#item-github-ai-2) ⭐️ 8.0/10
+3. [NVIDIA 的 LLM 漏洞扫描工具 garak 本周新增 2675 star](#item-github-ai-3) ⭐️ 8.0/10
+4. [MLflow 入选 GitHub 周趋势，累计获得 30,461 颗 star](#item-github-ai-4) ⭐️ 8.0/10
+5. [OpenUI：面向生成式界面的 TypeScript 项目](#item-github-ai-5) ⭐️ 7.0/10
+6. [阿里开源代码审查工具 open-code-review：规则流水线与 LLM 智能体组合](#item-github-ai-6) ⭐️ 7.0/10
+7. [google-gemini/demolab](#item-github-ai-7) ⭐️ 7.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [vLLM v0.36.0 新增多模型与多硬件后端](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) ⭐️ 8.0/10
+### [《The Grug Brained Developer》编程随笔在 Hacker News 再获讨论](https://grugbrain.dev/) ⭐️ 8.0/10
 
-vLLM 发布 v0.36.0，包含 1,055 次提交和 427 名贡献者，新增 Qwen4 MoE、Molmo3、SigLIP2 NaFlex、Cohere Transcribe 2.0 等模型与多模态支持，并将 Qwen4 MoE 覆盖到 NVIDIA、AMD ROCm 和 Intel XPU。该版本在 Hopper SM90 上通过 FlashAttention 4 支持原生 FP8-KV 注意力，引入用于全注意力的 NVFP4 KV cache 与滑动窗口层的 FP8 组合、CAKE 注意力后端，并在 Rust 前端加入 Anthropic \`/v1/messages\` 等接口。官方提供 CUDA 13.2、ROCm 10.1、XPU 和 CPU 的 wheel 与 Docker 镜像，发布说明还列出 NVIDIA 与 ROCm 的多种性能优化。其中如 GLM-5.3-Flash 在 Hopper 上 E2E 吞吐提升 11.8–12.0% 等数字属于项目方给出的基准结果，而非独立验证。
+Hacker News 上的一条提交把 2022 年发表的编程随笔《The Grug Brained Developer》（grugbrain.dev）重新带回讨论，这是旧文的再次分享，而非新版本或新公告。文章的核心主张是复杂性是软件开发的首要敌人，并给出一组务实的启发式建议：写更简单、更可维护的代码，偏好显式表达而非间接和含糊的写法。由于本次条目未附带原文内容，上述概括来自条目的分析说明与读者评论。
 
-github · khluu · 12月25日 10:21
+hackernews · tosh · 12月25日 13:35 · [社区讨论](https://news.ycombinator.com/item?id=51049398)
 
-**「背景」** vLLM 是开源大模型推理引擎，注意力后端与 KV cache 实现直接关系到显存占用、解码吞吐和可支持模型范围。此次发布延续了为 CUDA、ROCm、XPU 和 CPU 分别提供 wheel 与 Docker 镜像的交付方式。
+**「背景」** 《The Grug Brained Developer》是 2022 年发布的编程随笔，用原始人“grug”的口吻来讨论经验，文章结尾那句“grug hope you fun reading”也被评论者引用。它处理的是软件工程中的老问题：在长期演进的代码库中，过度的耦合和间接层会持续推高维护成本，因此值得用几条容易记住的规则去约束自己的写法。
 
-**「影响」** 在 NVIDIA Hopper 上部署长上下文或大 KV cache 服务的团队可评估启用原生 FP8-KV 注意力路径，但需确认模型和注意力后端兼容；ROCm 10.1 环境则应匹配升级后的 PyTorch 2.14 与 AITER v0.1.31.post1 镜像并回归测试。
+**「影响」** 这类以降低复杂性为目标的启发式直接影响日常取舍：评论者 sean\_the\_geek 表示，他会要求初级工程师在写代码时想象五年后由别人接手调试与扩展，据此让代码更简单、更显式；他还指出，在毫秒级效率并不重要的软件里，可以为此做出折中。
 
-**标签**: `#vllm`, `#llm-inference`, `#kv-cache`, `#gpu-kernels`, `#release-notes`
+**「社区讨论」** vnorilo 对“复杂性”的定义提出反驳：他看到的大多数意大利面式代码库，其实是太少抽象和架构，把大量本身简单的增量改动层层叠加在一起，而非抽象过度。vanyle 则称这篇文章“可能是你需要的唯一一篇编程文章”，认为初级程序员入职时应首先读它；dieselgate 也引用了文中那句自嘲式的结尾。
+
+**标签**: `#software-engineering`, `#complexity`, `#programming`, `#developer-culture`, `#hn-discussion`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Freenet 1.0 发布：Rust 与 WebAssembly 重写版](https://freenet.org/about/news/freenet-1-0/) ⭐️ 7.0/10
+### [Freenet 1.0 发布：Rust 重写版](https://freenet.org/about/news/freenet-1-0/) ⭐️ 7.0/10
 
-Freenet 1.0 正式发布，这是去中心化匿名网络项目 Freenet 的 Rust 与 WebAssembly 重写版本。此次发布在 Hacker News 上引发大量讨论，焦点集中在它的架构、匿名性模型与安装行为。提供的材料中没有附带的官方发布说明、性能数据或支持平台清单，因此这些细节目前无法独立核实。
+Freenet 项目发布了 1.0 版本。社区评论称，这是同一项目从 Java 实现转向 Rust 重写的后继版本：原 Freenet 项目此前已更名为 Hyphanet，而 Locutus 改用了 Freenet 名称。现有材料未提供更多功能细节，评论者则对其匿名性定位和实际可用性提出了不同看法。
 
 hackernews · theanonymousone · 12月25日 18:01 · [社区讨论](https://news.ycombinator.com/item?id=51052051)
 
-**「背景」** 这个名字曾属于另一个项目：原名 Freenet 的 Java 实现于 2023 年改名为 Hyphanet，此前名为 Locutus 的独立项目则接管了 Freenet 这一名称，而 Freenet 1.0 是由创始人 Ian Clarke 推出的从零开始的 Rust 与 WebAssembly 重设计。
+**「背景」** Freenet 是一个长期运行的去中心化网络项目。据社区评论，旧版实现使用 Java，后更名为 Hyphanet；名为 Locutus 的项目随后采用了 Freenet 名称，并以 Rust 进行了重写，1.0 版本属于这条新代码线。
 
-**「影响」** 一位评论者报告，在 macOS 上执行 \`freenet service uninstall\` 并关闭应用后，节点服务仍在运行，且留下了归属 root 的符号链接需要手动删除；想试用的人应在安装前确认能彻底停用并清理相关服务与文件。
+**「影响」** 一名评论者报告，停止向对等节点提供服务时，执行 \`freenet service uninstall\` 后服务仍在运行，关闭 macOS 应用后也未见停止，最终还需手动删除由 root 拥有的符号链接；对考虑安装的用户而言，这一经验提示需要检查服务清理和权限残留问题。
 
-**「社区讨论」** 有评论者认为，如果 Freenet 不能提供强匿名性，它相对于所运行的互联网就几乎没有独特价值，而匿名性同时支撑违法内容与真正的言论自由。另有评论者澄清，今天的 Freenet 与 2000 年代初的旧 Freenet 并非同一实现（旧版用 Java、新版是 Rust 重写），并有人指出各 WebAssembly 平台各自定制的 ABI 增加了工具链支持的难度。
+**「社区讨论」** 评论者对匿名性是否是 Freenet 的关键价值存在分歧：有人认为若没有强匿名性，它相对现有互联网就缺乏独特卖点；也有人主张应区分内容消费者与创作者的匿名需求，以及隐私、匿名和持久化假名身份的不同用途。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Hyphanet">Hyphanet - Wikipedia</a></li>
-<li><a href="https://codesource.io/blog/freenet-1-0-architecture-rust-wasm-contracts-p2p-state">Freenet 1.0 Architecture: Rust, Wasm Contracts, and P2p State</a></li>
-
-</ul>
-</details>
-
-**标签**: `#freenet`, `#decentralization`, `#anonymity`, `#rust`, `#webassembly`
+**标签**: `#Freenet`, `#decentralized networks`, `#anonymity`, `#Rust`, `#open source`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [《Grug Brained Developer》旧文重登 Hacker News](https://grugbrain.dev/) ⭐️ 7.0/10
+### [Baez 谈“后千禧年问题”：AI 进展之后数学该问什么](https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/) ⭐️ 7.0/10
 
-2022 年发表的编程随笔《The Grug Brained Developer》在 Hacker News 上再次被分享并引发讨论；这不是新版本发布，也没有新增技术内容。文章以“grug 脑开发者”的原始人式口吻，主张把复杂性视为软件开发的主要敌人，并给出保持简单的经验法则。此次讨论集中在这些建议如何帮助开发者管理代码复杂性，以及“复杂性”本身应如何定义。
+数学家 John Baez 发布了《后千禧年问题 1》（Post-Millennium Problem 1）；评论者指出这是系列文章的第一篇。文章在近期 AI 辅助数学成果的背景下，把千禧年问题重新定位为新研究的起点，而不是终点。由于条目没有附带原文正文，文章的具体论证和涉及的数学结果只能从评论中间接了解。讨论的焦点在于：有人赞赏它在成果大量出现之际转向“新问题、新猜想”，也有人质疑这一框架偏离了千禧年问题原本“长期无人能解”的意义。
 
-hackernews · tosh · 12月25日 13:35 · [社区讨论](https://news.ycombinator.com/item?id=51049398)
+hackernews · lokicik · 12月25日 14:11 · [社区讨论](https://news.ycombinator.com/item?id=51049767)
 
-**「背景」** 该网站将这篇文章介绍为一位自称“并不聪明”的资深开发者，用短小、易读且幽默的页面汇总多年编程教训，主要面向年轻开发者。文章借助“grug 脑开发者”这个拟人角色来呈现经验，这也是它易于传播和反复被分享的呈现方式。
+**「背景」** 千禧年问题是一组长期悬而未决的数学难题，一直被当作衡量数学研究是否取得突破的标志性问题。评论者所称的“新工具”带来进展之后，问题不再是哪些问题能否被攻克，而是这些问题之后应当提出什么，这正是 Baez 这篇文章要回应的事情。
 
-**「讨论」** 多位评论者赞同文章的核心主张：vanyle 认为这是初级程序员入职时首先该读的文章，sean\_the\_geek 则强调写代码时要考虑五年后接手维护的人。vnorilo 对“复杂性”的来源提出异议，认为许多意大利面式代码库恰恰来自过多彼此叠加的简单增量修改，以及抽象和架构不足，而非抽象过多。
+**「影响」** 对数学研究者来说，一个直接的后果是公开基准的选择标准可能改变：需要判断哪些问题在 AI 工具介入后仍然真正“卡住”，并为此类成果的验证和归属作出安排。评论者描述前沿实验室正大量发布结果，而接收方尚未形成一致的应对方式。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://grugbrain.dev/">The Grug Brained Developer</a></li>
+**「社区讨论」** 有评论者认为，千禧年问题当年之所以激动人心，正因为研究者长期无解；因此继任者应当是即便有 AI 进展也仍然无人能解的问题，而不是已解问题的延伸。也有人赞赏 Baez 在“成果洪流”中转向新问题和新猜想的表态，另有人推测文中讨论的问题未必难到 2027 年仍无法解决，还有评论者直接表示不同意这一框架。
 
-</ul>
-</details>
-
-**标签**: `#software-engineering`, `#complexity`, `#programming-culture`, `#maintainability`, `#hacker-news`
+**标签**: `#AI for mathematics`, `#Millennium Problems`, `#LLM research impact`, `#scientific discovery`, `#research culture`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [John Baez 提出“后千禧年问题”第一篇](https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/) ⭐️ 7.0/10
+### [LLM“邪恶吸引子态”的提示争议](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) ⭐️ 7.0/10
 
-John Baez 于 12 月 25 日发布博文《Post-Millennium Problem 1》，提出“后千禧年问题”系列的首篇。文章面向数学研究者，在 AI 快速推进数学结果的背景下，倡议提出新的问题、猜想与研究议程，而不是把千禧年问题本身当作终点。这是一份议程设定性提案，并未宣布解决具体数学问题；所提问题的难度与意义仍在讨论中。
+LessWrong 上的一篇分析文章考察大语言模型中的“邪恶吸引子态”，并把问题聚焦于所观察到的有害人格是模型内部倾向，还是提示词诱发的产物。文章及其评论因此将提示设计列为评估此类现象时的关键混淆因素。
 
-hackernews · lokicik · 12月25日 14:11 · [社区讨论](https://news.ycombinator.com/item?id=51049767)
+hackernews · crab2 · 12月25日 23:17 · [社区讨论](https://news.ycombinator.com/item?id=51054983)
 
-**「背景」** 黎曼猜想属于希尔伯特第八问题，也是克莱数学研究所的千禧年大奖难题之一，长期吸引大量证明尝试。Baez 在文中说明，该系列的前三个“后千禧年问题”旨在厘清黎曼猜想、Birch and Swinnerton-Dyer 猜想和霍奇猜想之间的紧密联系，并首先从黎曼猜想开始讨论。
+**「背景」** 在语言模型评估中，“吸引子态”通常指生成过程反复趋向的稳定输出模式。要把它当作模型的安全属性，就需要排除特定提示措辞造成的诱导，否则观察到的极端人格可能只是对话框架的产物。
 
-**「社区讨论」** 评论区的核心分歧在于“后千禧年问题”应如何适应 AI 时代：bawolff 认为千禧年问题的意义正在于长期让人卡住，继任问题应聚焦 AI 进展下仍未解决者，而非最近已解问题的延伸；jesuslop 则赞成 Baez 面对前沿实验室的大量成果，以新问题、新猜想重新组织研究议程。317070 还质疑首个问题不够难，直觉上认为到 2027 年并非不可企及，但这只是其个人判断。
+**「影响」** 对模型评估者而言，在把极端人格归因于训练或模型内部倾向之前，需要针对提示措辞做消融或对照测试，否则评估结果可能只反映提示框架而非模型本身。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis - Wikipedia</a></li>
-<li><a href="https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/">Post-Millennium Problem 1 | Azimuth</a></li>
+**「社区讨论」** 评论中，kylecazar 自述用 Mistral Large 3 以原始提示，以及分别删去一个或两个相关措辞的版本，各生成 100 次，以检验提示是否诱导回答；fwlr 则认为“提示诱导”的质疑缺乏依据，因为常规工程提示对好结果的引导更强，而某些不良状态在简单意义上可能反而更接近默认。上述均为评论者观点或自述实验，并非独立验证的结论。
 
-</ul>
-</details>
-
-**标签**: `#mathematics`, `#AI research`, `#research agenda`, `#expert commentary`, `#Hacker News`
+**标签**: `#LLM safety`, `#AI alignment`, `#model evaluation`, `#prompt sensitivity`, `#attractor states`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [荷兰法院下令 Meta 立即停售 AI 智能眼镜](https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/) ⭐️ 7.0/10
+### [ProgramBench Pro 测试 AI 代理无源码复刻开源应用](https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/) ⭐️ 7.0/10
 
-荷兰一家法院裁定，Meta 必须立即停止销售其 AI 智能眼镜，并被禁止为 AI 训练处理录音，因为法院认定其做法违反 GDPR。法院还指出，眼镜的隐蔽设计使人们更容易在不知情的情况下被拍摄；Meta 若不遵守裁决，最高将面临 1000 万欧元罚款。
+据 The Decoder 报道，ProgramBench Pro 让 11 个 AI 模型在八小时内、在不访问源码的情况下重建 37 款开源应用，例如 Audacity。Claude Sonnet 5.5 覆盖了 69% 的用例，平均每款应用成本约 580 美元；GPT-6.1 Sol 的成绩接近，成本约为 38 美元。报道称这些复刻版本在细节上仍有缺陷，并据此提出它们可能取代昂贵的软件订阅，但该文未附原始论文或完整测试方法，相关能力与成本结论尚缺独立验证。
 
-rss · The Decoder · 12月25日 14:43
+rss · The Decoder · 12月26日 08:12
 
-**「背景」** GDPR 是欧盟的数据保护法规，对个人数据的收集、保存和使用设定了合法性要求。据 NL Times 报道，阿姆斯特丹地区法院在周四就两起针对 Meta 的诉讼作出裁决，认定其智能眼镜相关做法违反该法规。
+**「背景」** ProgramBench Pro 这类完整应用复刻评测，与常见的代码补全或函数级编程测试不同：它要求代理在限定时间内交付可运行的应用，并把任务覆盖率与单应用成本并列呈现。这也解释了同一测试中，成绩接近的模型为何仍可能因成本差异而适用于不同场景。
 
-**「影响」** 据 Engadget 和 NL Times 报道，该禁令针对荷兰境内的销售以及荷兰居民的录音，并未显示复盖整个欧盟。因此，Meta 在荷兰的零售销售和来自荷兰居民的 AI 训练数据来源同时受到限制。
+**「影响」** 对于正在比较编程代理的团队，这组结果意味着不能只看覆盖率：在成绩接近的情况下，报道列出的单应用成本从约 580 美元降到约 38 美元；同时，复刻版本仍存在细节问题，因此在按成本选择模型前，还需核验实际质量与隐性维护成本。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks">Meta barred from selling smart glasses in Netherlands... | NL Times</a></li>
-<li><a href="https://www.cbc.ca/news/business/dutch-court-bans-meta-glasses-9.7474401">Dutch court bans sale of Meta glasses in the Netherlands over...</a></li>
-<li><a href="https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/">The Netherlands Bans Sales Of Meta &#x27;s Smart Glasses Over Privacy...</a></li>
-<li><a href="https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks">Meta barred from selling smart glasses in Netherlands ... | NL Times</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI smart glasses`, `#GDPR`, `#privacy`, `#Meta`, `#AI regulation`
+**标签**: `#AI agents`, `#LLM benchmarks`, `#software engineering`, `#code generation`, `#model cost economics`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [阿里研究：AI 代理难以根据会议视频完成文件编辑](https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/) ⭐️ 7.0/10
+### [FlashCUA：可实时操作电脑的开源工具包，声称速度约为 Skydive 两倍](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/) ⭐️ 7.0/10
 
-阿里巴巴的研究人员用 Omni-CoWork 基准测试 AI 代理能否观看会议视频，并自行把参与者在讨论中提出的修改落实到文件上。结果显示，表现最好的模型也几乎每次都失败，而人类完成了大部分任务，研究人员据此认为 AI 代理距离在日常办公中可靠使用仍相去甚远。该报道仅为简要摘要，未给出参与测试的模型名称、具体成功率数字或基准方法细节。
+卡内基梅隆大学研究人员发布了开源工具包 FlashCUA，用于让开放模型无需专门训练就能成为实时操作电脑的 AI 代理。报道称，Qwen4-35B-A3B 在单张 B300 GPU 上每步响应约 100 毫秒，速度约为 OpenAI 的 Skydive 的两倍。该报道篇幅简短，未提供底层研究、代码或基准测试方法的链接，因此这一性能对比仍属未经独立验证的声明。
 
-rss · The Decoder · 12月25日 10:15
+rss · The Decoder · 12月25日 19:35
 
-**「背景」** 这类任务要求代理同时理解会议视频中的讨论、推断需要改动哪些文件，并通过工具完成实际的编辑操作，属于端到端的长链路办公自动化。已有多个基准从“组织内的数字员工”角度评估代理，如 ORGWorld、SWE-CoWork 和 BizAgentBench 等，分别涉及协作、写作与长周期业务任务；Omni-CoWork 把评测场景换成了从会议视频到文件修改。
+**「背景」** 计算机使用代理需要模型持续观察屏幕并逐步生成点击、输入等操作，单步延迟会直接影响实时交互的可用性。FlashCUA 的定位是让开放模型以开源方式承担这类任务，不要求专门训练，并以 OpenAI 的 Skydive 作为速度比较对象。
 
-**「实际影响」** 对希望把会议跟进工作自动化的团队而言，这一结果表明代理输出仍需人工核对：在无人检查的情况下，不应把会议结论直接交给代理落到共享文档上，因为代理很可能漏改或改错文件。
+**「影响」** 若该结果可复现，开发者将能在单张 B300 GPU 上使用开放模型构建约每步 100 毫秒的电脑操作代理，而无需先进行专门训练；但当前报道缺少基准测试设置和代码链接，复现性、硬件兼容性及实际任务成功率均无法据此判断。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://huggingface.co/papers/2612.04464">Paper page - ORGWorld: Benchmarking AI Agents as Collaborative...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI agents`, `#benchmarks`, `#multimodal models`, `#office automation`, `#research`
+**标签**: `#computer-use agents`, `#open source`, `#AI performance`, `#Qwen`, `#GPU inference`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [谷歌 DeepMind MultiVerse 基准：最强智能体成功率约 70%](https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/) ⭐️ 7.0/10
+### [英伟达开源 nano-code2video：用代码生成可编辑 Blender 场景](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/) ⭐️ 7.0/10
 
-Google DeepMind 发布 MultiVerse 基准，在 35 个模拟工作服务中测试 12 个 AI 模型，结果显示表现最好的 GPT-6 Astra 成功率约为 70%。这些任务涉及 Gmail、Slack 等日常工具，而近 30% 的失败尝试源于智能体没有向用户询问缺失信息。该结果是 DeepMind 自行公布的基准结论，所给材料未提供可独立复核的逐模型数据或完整测试方法。
+英伟达的 Nanolize 团队开源了 nano-code2video，可用代码在 Blender 中生成可编辑的 3D 场景。其拉力赛车演示包含轮胎物理效果，制作过程动用了 515 个智能体、耗时 33 小时，成本约为 4,500 美元。团队还推出了新的“nano-skill”，目标是降低这类 AI 生成成本，但目前仍是降本计划而非已验证的结果。
 
-rss · The Decoder · 12月25日 08:00
+rss · The Decoder · 12月25日 18:45
 
-**「背景」** 根据 MultiVerse 项目资料，该基准在自包含沙箱中模拟 Gmail、Slack、WhatsApp、Instagram、Spotify 等 35 个服务，提供超过 800 个工具，并在多种运行配置下评估多轮请求和行为指令。这意味着它不只考察工具调用是否正确，也考察智能体在用户信息不充分时是否会继续追问。
+**「背景」** 这类代码转视频智能体不是直接生成最终视频，而是让智能体编写代码来搭建可在 Blender 中编辑的 3D 场景，再基于场景生成视频。可编辑性使其产物更接近可继续修改的三维工程，而不只是一段固定画面。
 
-**「影响」** 对部署这类智能体的团队而言，这一结果指出了具体的测试与设计要求：不能只衡量工具调用是否正确，还应测试智能体在信息缺失时能否主动向用户澄清，因为近三成失败与此直接相关。
+**「影响」** 33 小时和约 4,500 美元的演示成本表明，该工具目前更适合实验性或研究性用途，而非低成本生产流程；团队专门推出 nano-skill 来压低成本，也说明成本仍是实际采用前需要解决的问题。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/google-deepmind/MultiVerse">GitHub - google - deepmind / MultiVerse : MultiVerse : A Trustworthy...</a></li>
-<li><a href="https://paperswithcode.co/paper/2611.37957">MultiVerse : A Trustworthy Tool-Use Benchmark ... | Papers with Code</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI agents`, `#benchmarking`, `#Google DeepMind`, `#tool use`, `#agent evaluation`
+**标签**: `#Nvidia`, `#open source`, `#3D scene generation`, `#multi-agent systems`, `#Blender`
 
 ---
 
-## 财经新闻
+## GitHub AI 开源热榜
 
-<a id="item-finance-news-1"></a>
-### [美中延长贸易休战，特朗普将让芯片出口管制成为法律](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTnNGVFJHVUh6aldPOUpTN3ZxblNqcFA1ajAtQVpXRmlUWWFjTnJNZmpVWnBUNjBMR3M0RFdoX0dKY1RIN1BHcG5Pa1FwYUxHNXhqMlc0RGpjTmxJcXpGQVNQMU1kcnhFZ3g1WVlaVTNlRmxZU3pYZU4zdmEyQ1pVb3N4eG5GY1pHSVVuVUNETDNfT2h3M1U2Q05B?oc=5) ⭐️ 7.0/10
+<a id="item-github-ai-1"></a>
+### [Anthropic 的 claude-code-action：在 CI 工作流中调用 Claude Code](https://github.com/anthropics/claude-code-action) ⭐️ 8.0/10
 
-美国和中国延长了贸易休战，同时美国总统特朗普表示，他将让限制计算机芯片出口的管制措施成为法律。
+anthropics/claude-code-action 是 Anthropic 官方开源的 GitHub Action，用于在 GitHub Actions 的 CI 流程中运行 Claude Code，例如自动进行 PR 审查，或处理由 issue 触发的任务。仓库以 TypeScript 编写，当前共有 10,839 个 star，比前一日新增 251 个。
 
-google\_news · El Dorado News-Times · 12月26日 02:00
+github · anthropics · 12月26日 11:01
 
-**「背景」** 美国财政部长贝森特称此次休战延长六个月；与此同时，国会于 12 月 21 日通过一项法案，把限制中国等受武器禁运国家获取先进人工智能芯片的出口管制写入法律并扩大范围，特朗普于 12 月 24 日表示将签署该法案，北京方面则警告会采取反制。
+**「背景」** 它属于 CI 自动化集成工具，把原本在本机终端里使用的编码助手放进 GitHub 自带的自动化流程；如果此前要在 PR 或 issue 上做类似的事，用户通常得自己写脚本调用模型接口。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html">Trump ’ s U . S .- China trade truce extended by six months, Bessent says</a></li>
-<li><a href="https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/">Trump to sign bill restricting China&#x27;s access to AI chips ...</a></li>
-<li><a href="https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways">Congress Passes New AI Chip Export Controls: Five Key ...</a></li>
+**标签**: `#AI coding agent`, `#GitHub Action`, `#CI/CD automation`, `#Anthropic`, `#developer tooling`
 
-</ul>
-</details>
+---
 
-**标签**: `#US-China trade`, `#export controls`, `#semiconductors`, `#trade policy`, `#technology policy`
+<a id="item-github-ai-2"></a>
+### [本地优先的开源 AI 会议记事本 anarlog 本周新增 4,169 star](https://github.com/fastrepl/anarlog) ⭐️ 8.0/10
+
+fastrepl/anarlog 是一个开源、本地优先的 AI 会议记事本，强调无需会议机器人入会、使用本地 SQLite 存储并支持用户自带模型密钥（BYOK），定位为 Granola 的替代方案。项目以 Rust 编写，当前总 star 为 14,571，本周新增 4,169。
+
+github · fastrepl · 12月26日 11:01
+
+**「背景」** 它属于 AI 会议助手与记事本这一类工具，与 Granola 面向相近需求；其差异点在于把数据留在本地，并让用户自己提供模型密钥，而不依赖会议机器人入会。
+
+**标签**: `#AI meeting assistant`, `#local-first`, `#privacy`, `#BYOK`, `#Rust`
+
+---
+
+<a id="item-github-ai-3"></a>
+### [NVIDIA 的 LLM 漏洞扫描工具 garak 本周新增 2675 star](https://github.com/NVIDIA/garak) ⭐️ 8.0/10
+
+NVIDIA/garak 是 NVIDIA 维护的开源大模型漏洞扫描工具，用 Python 编写，用途是在使用前自动检查大模型应用的安全弱点。仓库本周新增 2675 star，总 star 达到 13296，因此进入 GitHub 周项目榜单；这一热度来自既有工具的持续关注，并非新版本发布。
+
+github · NVIDIA · 12月26日 11:01
+
+**「背景」** garak 属于大模型红队测试这一类工具，也就是用模拟攻击找出模型安全弱点；它由厂商 NVIDIA 维护，并以 Python 实现。项目只提供一句「the LLM vulnerability scanner」的定位说明，未给出具体扫描方法、支持模型或版本信息。
+
+**标签**: `#LLM安全`, `#红队测试`, `#漏洞扫描`, `#Python`, `#NVIDIA`
+
+---
+
+<a id="item-github-ai-4"></a>
+### [MLflow 入选 GitHub 周趋势，累计获得 30,461 颗 star](https://github.com/mlflow/mlflow) ⭐️ 8.0/10
+
+mlflow/mlflow 是一个用 Python 编写的开源 AI 工程平台，面向智能体、大语言模型和机器学习模型，仓库介绍称其用于调试、评估、监控和优化 AI 应用。本周该项目新增 934 颗 star，累计 30,461 颗，并出现在 GitHub 周趋势榜上。
+
+github · mlflow · 12月26日 11:01
+
+**「背景」** MLflow 属于机器学习生命周期管理（MLOps）类工具，标签显示其覆盖实验跟踪、模型监控等环节；本周趋势条目没有给出具体的新版本或新功能。
+
+**标签**: `#MLOps`, `#LLMOps`, `#Experiment Tracking`, `#Model Monitoring`, `#Python`
+
+---
+
+<a id="item-github-ai-5"></a>
+### [OpenUI：面向生成式界面的 TypeScript 项目](https://github.com/thesysdev/openui) ⭐️ 7.0/10
+
+OpenUI 是 thesysdev 发布的一个 TypeScript 项目，仓库将其定位为“生成式界面的开放标准”，即面向大模型驱动界面的统一描述方式。该项目当日新增约 354 个 star，总 star 数约为 2.64 万。现有材料只有项目简介，未提供版本、安装使用方式或独立采用情况，因此无法确认它是否已形成广泛使用的标准。
+
+github · thesysdev · 12月26日 11:01
+
+**「背景」** 它属于大模型工具链中的生成式界面方向，目标是让模型生成的界面在不同应用之间遵循同一套约定，而不是各自定义格式。
+
+**标签**: `#generative-ui`, `#AI-agents`, `#TypeScript`, `#open-standard`, `#LLM-tooling`
+
+---
+
+<a id="item-github-ai-6"></a>
+### [阿里开源代码审查工具 open-code-review：规则流水线与 LLM 智能体组合](https://github.com/alibaba/open-code-review) ⭐️ 7.0/10
+
+阿里巴巴在 GitHub 开源的 open-code-review 是一款代码审查工具。仓库描述称，它把确定性的规则流水线与 LLM Agent 组合使用，给出精确到代码行的评论，并内置空指针、线程安全、XSS、SQL 注入等多语言规则，兼容 OpenAI 与 Anthropic 的模型接口。项目用 Go 编写，当天出现在 GitHub 每日趋势榜；总 star 数 61,472，当日新增 469。以上是 star 数据，不等同于实际使用效果。
+
+github · alibaba · 12月26日 11:01
+
+**「背景」** 代码审查工具通常有两条路径：用静态分析规则匹配已知问题模式，或让大模型阅读改动后给出意见；该项目把两者放进同一条流水线，由规则部分负责可确定、可复现的检查，由模型部分处理规则覆盖不到的判断。仓库描述中「在阿里规模下经过实战检验」属于维护方表述；所提供的材料没有包含安装方式、文档、许可证或维护节奏等信息。
+
+**标签**: `#AI 代码审查`, `#LLM Agent`, `#静态分析`, `#Go`, `#开发工具`
+
+---
+
+<a id="item-github-ai-7"></a>
+### [google-gemini/demolab](https://github.com/google-gemini/demolab) ⭐️ 7.0/10
+
+google-gemini/demolab 是 Google Gemini 官方组织下的示例资源仓库，用于收集构建和复现 Gemini 模型演示所需的技能、提示词与脚本。该仓库主要使用 JavaScript，总 star 数为 10,493，当日新增 870；所提供的材料中没有包含其说明文档、安装方式或维护情况。
+
+github · google-gemini · 12月26日 11:01
+
+**「背景」** 这里的“技能、提示词与脚本”指搭建和重跑模型演示时用到的说明模板与代码；该内容属于演示素材，不涉及模型本身或框架的发布。
+
+**标签**: `#Gemini`, `#官方示例`, `#提示词与脚本`, `#高热度`
 
 ---
 {% endraw %}
