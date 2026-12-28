@@ -1,7 +1,9 @@
 (function () {
   'use strict';
 
-  var ACTIONS_URL = 'https://github.com/xuxiaomu/Horizon/actions/workflows/daily-summary.yml';
+  var REFRESH_URL = 'https://github.com/xuxiaomu/Horizon/issues/new?title=' +
+    encodeURIComponent('更新日报') + '&body=' +
+    encodeURIComponent('点击下方 Create issue 提交后，约 3~5 分钟刷新日报页面即可看到最新内容。');
   var detailsList = [];
 
   var MOBILE_CSS = `
@@ -306,11 +308,11 @@ details.hz-item[open] > summary.hz-item-summary::after { transform: rotate(180de
 
     var update = document.createElement('a');
     update.className = 'hz-btn hz-btn-primary';
-    update.href = ACTIONS_URL;
+    update.href = REFRESH_URL;
     update.target = '_blank';
     update.rel = 'noopener';
     update.textContent = '手动更新日报 ↗';
-    update.title = '打开 GitHub Actions，点击 Run workflow 生成最新日报';
+    update.title = '打开 GitHub 新建 Issue 页面，点击提交即可更新日报';
     bar.appendChild(update);
 
     if (detailsList.length) {
