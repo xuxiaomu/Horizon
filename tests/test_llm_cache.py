@@ -178,18 +178,20 @@ class LLMResponseCacheTests(unittest.TestCase):
         self.assertEqual(len(inner.calls), 1)
 
     def test_cache_can_be_disabled(self):
-        cache = ResponseCache.from_environment({"HORIZON_LLM_CACHE": "off"})
-        self.assertFalse(cache.enabled)
-        inner = FakeClient()
-        client = self._wrapped(inner, cache)
+        for environment in ({}, {"HORIZON_LLM_CACHE": "off"}):
+            with self.subTest(environment=environment):
+                cache = ResponseCache.from_environment(environment)
+                self.assertFalse(cache.enabled)
+                inner = FakeClient()
+                client = self._wrapped(inner, cache)
 
-        async def run():
-            await client.complete(system="s", user="u")
-            await client.complete(system="s", user="u")
+                async def run():
+                    await client.complete(system="s", user="u")
+                    await client.complete(system="s", user="u")
 
-        asyncio.run(run())
-        self.assertEqual(len(inner.calls), 2)
-        self.assertEqual(get_cache_stats(), (0, 0))
+                asyncio.run(run())
+                self.assertEqual(len(inner.calls), 2)
+                self.assertEqual(get_cache_stats(), (0, 0))
 
     def test_namespace_requires_one_fixed_model(self):
         base = {

@@ -1222,13 +1222,14 @@ request; cached responses are never used as a substitute for changed input.
 External tools such as history and web search still run before an enrichment
 response is looked up.
 
-By default the cache is stored at `~/.cache/horizon/llm_responses.json` and
-entries expire after 72 hours. Override the path with `HORIZON_LLM_CACHE` and
-the lifetime with `HORIZON_LLM_CACHE_TTL_HOURS`. Set `HORIZON_LLM_CACHE=off` to
-disable reuse for a run. Provider fallback chains and multi-model fallback
-lists are not cached because the answering provider can change between runs.
+Reuse is opt-in. Set `HORIZON_LLM_CACHE` to a cache file path such as
+`~/.cache/horizon/llm_responses.json`; when it is unset or `off`, every request
+goes to the configured model. Entries expire after 72 hours by default and the
+lifetime can be changed with `HORIZON_LLM_CACHE_TTL_HOURS`. Provider fallback
+chains and multi-model fallback lists are not cached because the answering
+provider can change between runs.
 
 The cache contains prompts and generated public-content artifacts, but no API
-keys or other credentials. The daily GitHub Actions workflow persists this
-directory between runs with `actions/cache`; delete the cache file or change its
-path to force all responses to be regenerated.
+keys or other credentials. The daily GitHub Actions workflow enables the cache
+and persists its directory between runs with `actions/cache`; delete the cache
+file or change its path to force all responses to be regenerated.

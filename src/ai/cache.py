@@ -120,17 +120,16 @@ class ResponseCache:
     ) -> "ResponseCache":
         """Load the cache configured by ``HORIZON_LLM_CACHE``.
 
-        By default it lives under ``~/.cache/horizon`` and is reused by the
-        GitHub Actions cache in the daily workflow.  Set the variable to
-        ``off`` to disable reuse for a run.
+        Reuse is opt-in: when ``HORIZON_LLM_CACHE`` is unset or ``off`` the
+        cache is disabled.  The daily GitHub Actions workflow explicitly sets
+        it to ``~/.cache/horizon/llm_responses.json`` and persists that
+        directory with actions/cache.
         """
         values = os.environ if env is None else env
         raw_path = values.get(ENV_CACHE_PATH, "").strip()
-        if raw_path.lower() in _DISABLED_VALUES:
+        if not raw_path or raw_path.lower() in _DISABLED_VALUES:
             return cls(None, clock=clock)
-        path = Path(raw_path).expanduser() if raw_path else (
-            Path.home() / ".cache" / "horizon" / "llm_responses.json"
-        )
+        path = Path(raw_path).expanduser()
         try:
             ttl_hours = float(values.get(ENV_CACHE_TTL_HOURS, DEFAULT_TTL_HOURS))
             if ttl_hours <= 0:
