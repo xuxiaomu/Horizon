@@ -1,0 +1,77 @@
+name: Daily Horizon Summary
+
+on:
+  schedule:
+    # GitHub scheduled workflows use UTC (Asia/Shanghai = UTC+8).
+    # 23:30 UTC = 07:30 Beijing time (next day); 03:20 UTC = 11:20 Beijing time.
+    # The 30-minute buffer on the morning run offsets GitHub's usual queue delay.
+    - cron: '30 23 * * *'
+    - cron: '20 3 * * *'
+  workflow_dispatch:      # Allow manual trigger
+  issues:
+    types: [opened]
+
+concurrency:
+  group: daily-summary
+  cancel-in-progress: false
+
+jobs:
+  daily-summary:
+    if: github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && github.event.issue.title == '更新日报')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write  # Needed to commit changes
+      issues: write    # Needed to close the refresh request issue
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.26"
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Prepare GitHub Actions config
+        run: cp data/config.github.json data/config.json
+
+      - name: Run Horizon
+        env:
+          # Map secrets to environment variables expected by config.json
+          # Modify these based on your data/config.github.json provider settings
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          LWN_KEY: ${{ secrets.LWN_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          HORIZON_WEBHOOK_URL: ${{ secrets.HORIZON_WEBHOOK_URL }}
+          HORIZON_WEB_SEARCH_TIMEOUT: "10"
+        run: uv run horizon --hours 24
+
+      - name: Set current date as environment variable
+        run: echo "DATE=$(date +'%Y-%m-%d')" >> $GITHUB_ENV
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./docs
+          keep_files: true  # Keep existing summaries on gh-pages branch
+          commit_message: "📝 Daily Summary: ${{ env.DATE }}"
+          publish_branch: gh-pages
+          enable_jekyll: true
+
+      - name: Close refresh issue
+        if: github.event_name == 'issues' && success()
+        run: gh issue close "${{ github.event.issue.number }}" --comment "日报已更新完成，请回到日报页面刷新。"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

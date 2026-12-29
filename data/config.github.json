@@ -1,0 +1,112 @@
+{
+  "ai": {
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "temperature": 0.3,
+    "max_tokens": 8192,
+    "throttle_sec": 1,
+    "languages": ["zh"],
+    "analysis_concurrency": 5,
+    "enrichment_concurrency": 5
+  },
+  "processing": {
+    "profiles_dir": "profiles",
+    "default_profile": "tech-news",
+    "profile_settings": {
+      "tech-news": { "threshold": null, "topic_dedup": true },
+      "tech-blog": { "threshold": null, "topic_dedup": false },
+      "finance-news": { "threshold": null, "topic_dedup": true },
+      "world-news": { "threshold": null, "topic_dedup": true },
+      "github-ai": { "threshold": null, "topic_dedup": false }
+    }
+  },
+  "sources": {
+    "github": [
+      { "type": "user_events", "username": "karpathy", "enabled": true, "profile": "tech-news" },
+      { "type": "repo_releases", "owner": "vllm-project", "repo": "vllm", "enabled": true, "profile": "github-ai" },
+      { "type": "repo_releases", "owner": "sgl-project", "repo": "sglang", "enabled": true, "profile": "github-ai" },
+      { "type": "repo_releases", "owner": "ollama", "repo": "ollama", "enabled": true, "profile": "github-ai" },
+      { "type": "repo_releases", "owner": "huggingface", "repo": "transformers", "enabled": true, "profile": "github-ai" },
+      { "type": "trending", "since": "daily", "enabled": true, "category": "github-trending", "profile": "github-ai" },
+      { "type": "trending", "since": "weekly", "enabled": true, "category": "github-trending-weekly", "profile": "github-ai" }
+    ],
+    "hackernews": { "enabled": true, "fetch_top_stories": 30, "min_score": 120, "profile": "tech-news" },
+    "rss": [
+      { "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "enabled": true, "category": "ai-lab", "profile": "tech-news" },
+      { "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "enabled": true, "category": "ai-lab", "profile": "tech-news" },
+      { "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "enabled": true, "category": "ai-lab", "profile": "tech-news" },
+      { "name": "NVIDIA Blog", "url": "https://blogs.nvidia.com/feed/", "enabled": true, "category": "ai-lab", "profile": "tech-news" },
+      { "name": "GitHub Blog AI & ML", "url": "https://github.blog/ai-and-ml/feed/", "enabled": true, "category": "ai-lab", "profile": "tech-news" },
+      { "name": "Mistral AI", "url": "https://mistral.ai/news/rss", "enabled": true, "category": "ai-lab", "profile": "tech-news" },
+      { "name": "Microsoft Research", "url": "https://www.microsoft.com/en-us/research/feed/", "enabled": true, "category": "research", "profile": "tech-news" },
+      { "name": "The Decoder", "url": "https://the-decoder.com/feed/", "enabled": true, "category": "ai-media", "profile": "tech-news" },
+      { "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "enabled": true, "category": "ai-media", "profile": "tech-news" },
+      { "name": "MIT Technology Review AI", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "enabled": true, "category": "ai-media", "profile": "tech-news" },
+      { "name": "Semianalysis", "url": "https://newsletter.semianalysis.com/feed", "enabled": true, "category": "semiconductor", "profile": "tech-news" },
+      { "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "enabled": true, "category": "aiblog", "profile": "tech-blog" },
+      { "name": "Import AI", "url": "https://importai.substack.com/feed", "enabled": true, "category": "aiblog", "profile": "tech-blog" },
+      { "name": "Latent Space", "url": "https://www.latent.space/feed", "enabled": true, "category": "aiblog", "profile": "tech-blog" },
+      { "name": "Science News", "url": "https://www.science.org/rss/news_current.xml", "enabled": true, "category": "science", "profile": "tech-news" },
+      { "name": "STAT News", "url": "https://www.statnews.com/feed/", "enabled": true, "category": "biotech", "profile": "tech-news" },
+      { "name": "Nature", "url": "https://www.nature.com/nature.rss", "enabled": true, "category": "science", "profile": "tech-blog" },
+      { "name": "Nature Biotechnology", "url": "https://www.nature.com/nbt.rss", "enabled": true, "category": "biotech", "profile": "tech-blog" },
+      { "name": "arXiv q-bio", "url": "https://rss.arxiv.org/rss/q-bio", "enabled": true, "category": "biotech", "profile": "tech-blog" },
+      { "name": "USTR 美国贸易代表办公室", "url": "https://ustr.gov/rss.xml", "enabled": true, "category": "trade", "profile": "finance-news" },
+      { "name": "Federal Reserve", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "enabled": true, "category": "macro", "profile": "finance-news" },
+      { "name": "CNBC Markets", "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html", "enabled": true, "category": "markets", "profile": "finance-news" },
+      { "name": "CNBC World", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "enabled": true, "category": "world", "profile": "world-news" },
+      { "name": "CNBC 经济", "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html", "enabled": true, "category": "world-economy", "profile": "world-news" },
+      { "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "enabled": true, "category": "world-business", "profile": "world-news" },
+      { "name": "财联社电报", "url": "https://rsshub.app/cls/telegraph", "enabled": true, "category": "china", "profile": "world-news" },
+      { "name": "联合国新闻（中文）", "url": "https://news.un.org/feed/subscribe/zh/news/all/rss.xml", "enabled": true, "category": "world", "profile": "world-news" },
+      { "name": "白宫总统行动", "url": "https://www.whitehouse.gov/presidential-actions/feed/", "enabled": true, "category": "policy", "profile": "world-news" }
+    ],
+    "reddit": {
+      "enabled": true,
+      "fetch_comments": 5,
+      "subreddits": [
+        { "subreddit": "MachineLearning", "enabled": true, "sort": "hot", "time_filter": "day", "fetch_limit": 10, "min_score": 40, "profile": "tech-news" },
+        { "subreddit": "LocalLLaMA", "enabled": true, "sort": "hot", "time_filter": "day", "fetch_limit": 10, "min_score": 40, "profile": "tech-news" },
+        { "subreddit": "science", "enabled": true, "sort": "hot", "time_filter": "day", "fetch_limit": 8, "min_score": 60, "profile": "tech-news" },
+        { "subreddit": "biology", "enabled": true, "sort": "hot", "time_filter": "day", "fetch_limit": 8, "min_score": 40, "profile": "tech-news" }
+      ],
+      "users": []
+    },
+    "gdelt": {
+      "enabled": true,
+      "query": "(China OR \"United States\") (trade OR tariff OR sanctions OR semiconductor OR export OR diplomacy OR conflict OR summit)",
+      "mode": "ArtList",
+      "max_records": 75,
+      "category": "geopolitics",
+      "profile": "world-news"
+    },
+    "google_news": {
+      "enabled": true,
+      "query": "China US trade OR tariff OR export controls OR major summit OR 中美 OR 商务部 OR 重大政策 OR artificial intelligence OR biotechnology OR scientific breakthrough",
+      "language": "en",
+      "country": "US",
+      "max_results": 80,
+      "category": "world",
+      "profile": "world-news"
+    },
+    "telegram": { "enabled": false, "channels": [] },
+    "twitter": { "enabled": false, "users": [], "keywords": [] },
+    "openbb": { "enabled": false, "watchlists": [] }
+  },
+  "collection": { "time_window_hours": 24 },
+  "digest": {
+    "max_items": 28,
+    "group_by": "profile",
+    "category_groups": {
+      "tech": { "name": "科技与前沿", "limit": 7, "categories": ["tech-news", "tech-blog"] },
+      "world": { "name": "国内外重要新闻", "limit": 7, "categories": ["world-news"] },
+      "oss": { "name": "GitHub AI 开源热榜", "limit": 7, "categories": ["github-ai"] },
+      "finance": { "name": "财经与政策", "limit": 5, "categories": ["finance-news"] }
+    },
+    "default_group_limit": 2,
+    "profile_order": ["tech-news", "world-news", "github-ai", "finance-news", "tech-blog"]
+  },
+  "webhook": { "enabled": false }
+}
