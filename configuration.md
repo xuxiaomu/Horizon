@@ -1211,3 +1211,24 @@ uv run horizon-mcp
 Available tools include `hz_validate_config`, `hz_fetch_items`, `hz_score_items`, `hz_filter_items`, `hz_enrich_items`, `hz_generate_summary`, and `hz_run_pipeline`.
 
 See [`src/mcp/README.md`](../src/mcp/README.md) for the full tool reference and [`src/mcp/integration.md`](../src/mcp/integration.md) for client setup.
+
+## Model Response Reuse
+
+Horizon caches completed model responses so repeated runs can reuse results for
+unchanged content. The cache key covers the provider/model namespace, system
+prompt, user prompt, temperature, and output-token limit. A changed article,
+analysis, tool result, profile, prompt, or model therefore triggers a fresh
+request; cached responses are never used as a substitute for changed input.
+External tools such as history and web search still run before an enrichment
+response is looked up.
+
+By default the cache is stored at `~/.cache/horizon/llm_responses.json` and
+entries expire after 72 hours. Override the path with `HORIZON_LLM_CACHE` and
+the lifetime with `HORIZON_LLM_CACHE_TTL_HOURS`. Set `HORIZON_LLM_CACHE=off` to
+disable reuse for a run. Provider fallback chains and multi-model fallback
+lists are not cached because the answering provider can change between runs.
+
+The cache contains prompts and generated public-content artifacts, but no API
+keys or other credentials. The daily GitHub Actions workflow persists this
+directory between runs with `actions/cache`; delete the cache file or change its
+path to force all responses to be regenerated.
