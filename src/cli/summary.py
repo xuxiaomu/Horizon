@@ -7,7 +7,7 @@ from rich.console import Console
 from rich.table import Table
 from rich.text import Text
 
-from ..ai.tokens import get_usage_snapshot
+from ..ai.tokens import get_cache_stats, get_usage_snapshot
 
 if TYPE_CHECKING:
     from ..scrapers.collector import FetchReport
@@ -78,6 +78,7 @@ class RunSummary:
             icon, color, status = "success", "green", "completed successfully"
 
         self._add_tokens()
+        self._add_cache()
         self.console.print(f"\n{self.icons[icon]} Horizon {status} ({elapsed:.1f}s)", style=f"bold {color}")
         self.console.print(self.rows)
 
@@ -92,3 +93,11 @@ class RunSummary:
         self.add("Tokens", totals)
         for provider, counts in sorted(usage.per_provider.items()):
             self.add(f"  {provider}", f"{counts.total:,} (in: {counts.input_tokens:,}, out: {counts.output_tokens:,})")
+
+    def _add_cache(self) -> None:
+        hits, misses = get_cache_stats()
+        total = hits + misses
+        if not total:
+            return
+        rate = hits * 100.0 / total
+        self.add("Response cache", f"{hits:,} reused, {misses:,} model calls ({rate:.0f}% hit rate)")

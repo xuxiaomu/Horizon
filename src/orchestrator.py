@@ -1,5 +1,6 @@
 """Main orchestrator coordinating the entire workflow."""
 
+import logging
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from functools import cached_property
@@ -15,6 +16,7 @@ from .storage.manager import StorageManager
 from .services.publisher import DigestPublisher
 from .scrapers.collector import FetchReport, SourceCollector, sub_source_label
 from .ai.client import AIClient, create_ai_client
+from .ai.cache import CachedAIClient, ResponseCache, build_cache_namespace
 from .ai.analyzer import ContentAnalyzer
 from .ai.enricher import ContentEnricher, EnrichmentBatchResult
 from .ai.tokens import reset_usage
@@ -22,6 +24,9 @@ from .processing import ProfileRegistry, deduplication, filtering
 from .processing.filtering import BalancedDigestResult
 from .processing.selection import DigestSelector, FilteringPipelineResult
 from .processing.tools import ToolRegistry
+
+
+logger = logging.getLogger(__name__)
 
 
 class HorizonOrchestrator:
@@ -59,9 +64,28 @@ class HorizonOrchestrator:
         self.publisher = DigestPublisher(config, storage, self.profiles, self.console, self.icons)
 
     @cached_property
+    def llm_cache(self) -> ResponseCache:
+        """Load reusable model responses from the configured persistent cache."""
+        return ResponseCache.from_environment()
+
+    @cached_property
     def ai_client(self) -> AIClient:
         """Share one client and account selection across the run's AI stages."""
-        return create_ai_client(self.config.ai)
+        client = create_ai_client(self.config.ai)
+        namespace = build_cache_namespace(self.config.ai)
+        if namespace is None or not self.llm_cache.enabled:
+            return client
+        return CachedAIClient(
+            client,
+            self.llm_cache,
+            namespace,
+            default_temperature=getattr(
+                client, "temperature", getattr(self.config.ai, "temperature", None)
+            ),
+            default_max_tokens=getattr(
+                client, "max_tokens", getattr(self.config.ai, "max_tokens", None)
+            ),
+        )
 
     @cached_property
     def analyzer(self) -> ContentAnalyzer:
@@ -127,6 +151,15 @@ class HorizonOrchestrator:
             summary.finish(error=exc)
             await self.publisher.notify_failure(exc)
             raise
+        finally:
+            # Cache persistence is an optimization: never turn a completed
+            # digest into a failure because a cache file could not be written.
+            cache = self.__dict__.get("llm_cache")
+            if cache is not None and cache.enabled:
+                try:
+                    cache.save()
+                except OSError as exc:
+                    logger.warning("Could not save LLM response cache: %s", exc)
 
         summary.finish()
 

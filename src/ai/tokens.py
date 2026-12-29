@@ -32,6 +32,8 @@ class TokenUsageSnapshot:
 
 
 _provider_usage: Dict[str, ProviderUsage] = {}
+_cache_hits: int = 0
+_cache_misses: int = 0
 
 
 def record_usage(provider: str, input_tokens: int = 0, output_tokens: int = 0) -> None:
@@ -61,6 +63,26 @@ def get_usage_snapshot() -> TokenUsageSnapshot:
     )
 
 
+def record_cache_hit() -> None:
+    """Record one model call avoided by reusing a cached response."""
+    global _cache_hits
+    _cache_hits += 1
+
+
+def record_cache_miss() -> None:
+    """Record one request that had to call the configured model."""
+    global _cache_misses
+    _cache_misses += 1
+
+
+def get_cache_stats() -> tuple[int, int]:
+    """Return ``(reused_responses, model_calls)`` for the current run."""
+    return _cache_hits, _cache_misses
+
+
 def reset_usage() -> None:
     """Reset all accumulated usage (useful for tests)."""
+    global _cache_hits, _cache_misses
     _provider_usage.clear()
+    _cache_hits = 0
+    _cache_misses = 0
