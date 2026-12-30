@@ -6,100 +6,116 @@ lang: zh
 ---
 
 {% raw %}
-<p class="hz-updated">更新于北京时间 2026-12-30 09:26</p>
+<p class="hz-updated">更新于北京时间 2026-12-30 11:40</p>
 
-> 从 193 条内容中筛选出 23 条重要资讯。
+> 从 274 条内容中筛选出 23 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [glibc 26 年旧漏洞被指可无密码提权至 root](#item-tech-news-1) ⭐️ 8.0/10
-2. [ConfusedTCP：Linux 默认配置下的远程内核内存破坏](#item-tech-news-2) ⭐️ 8.0/10
+1. [26 年历史的 glibc 缺陷被指可本地提权至 root](#item-tech-news-1) ⭐️ 8.0/10
+2. [谷歌称测试环境遭入侵，两款 Gemini 模型代码被窃](#item-tech-news-2) ⭐️ 8.0/10
+3. [ConfusedTCP：Linux 默认配置下的远程内核内存破坏漏洞](#item-tech-news-3) ⭐️ 8.0/10
 
 **国内外重要新闻**
-1. [特朗普称对古巴军事打击“完全成功”并称古巴构成直接威胁](#item-world-news-1) ⭐️ 8.0/10
-2. [特朗普称美国“完全控制”霍尔木兹海峡，伊朗质疑美方谈判诚意](#item-world-news-2) ⭐️ 7.0/10
-3. [谷歌称攻击者从测试环境窃取两款 Gemini 模型代码](#item-world-news-3) ⭐️ 6.0/10
-4. [美国国会通过芯片出口管制立法，此前美中贸易休战延长六个月](#item-world-news-4) ⭐️ 6.0/10
-5. [美国将中国存储芯片企业长鑫存储移出五角大楼名单](#item-world-news-5) ⭐️ 6.0/10
-6. [美国众议院能源和商业委员会将于 2 月就 AI 举行听证，邀请马斯克、奥尔特曼等 CEO 作证](#item-world-news-6) ⭐️ 5.0/10
-7. [研究称企业内幕人士借信托向继承人转移至少 1780 亿美元](#item-world-news-7) ⭐️ 5.0/10
+1. [特朗普称美军对古巴打击“完全成功”，并称古巴构成“直接威胁”](#item-world-news-1) ⭐️ 8.0/10
+2. [特朗普称美国已“完全控制”霍尔木兹海峡，伊朗为直接谈判设条件](#item-world-news-2) ⭐️ 7.0/10
+3. [特朗普称对古巴的耐心「并非无限」 联合国安理会谴责美方打击](#item-world-news-3) ⭐️ 6.0/10
+4. [谷歌称攻击者通过员工凭证窃取两款 Gemini 模型代码](#item-world-news-4) ⭐️ 6.0/10
+5. [中国在联合国安理会谴责美国对古巴军事打击](#item-world-news-5) ⭐️ 6.0/10
+6. [美国因打击古巴在联合国遭批评，安理会未采取行动](#item-world-news-6) ⭐️ 6.0/10
+7. [美国将中国存储芯片企业 CXMT 移出五角大楼黑名单](#item-world-news-7) ⭐️ 6.0/10
 
 **GitHub AI 开源热榜**
-1. [MLflow 本周新增 1505 个 GitHub Star](#item-github-ai-1) ⭐️ 8.0/10
-2. [anarlog：Rust 编写的本地优先会议笔记工具](#item-github-ai-2) ⭐️ 8.0/10
-3. [Anthropic 开源 sandbox-runtime：无需容器的操作系统级沙箱](#item-github-ai-3) ⭐️ 8.0/10
-4. [MinerU：将复杂 PDF 和 Office 文档转为大模型可用的 Markdown/JSON](#item-github-ai-4) ⭐️ 8.0/10
-5. [0x0funky/agent-sprite-forge：用 Agent 技能生成 2D 游戏美术](#item-github-ai-5) ⭐️ 7.0/10
-6. [infiniflow/ragflow：RAG 引擎日增 280 star，总 star 约 9.7 万](#item-github-ai-6) ⭐️ 7.0/10
-7. [NVIDIA/NOCA：覆盖桌面、浏览器和终端的计算机操作智能体](#item-github-ai-7) ⭐️ 7.0/10
+1. [RAGFlow 进入 GitHub 日榜：总 star 为 96,773，当日新增 280](#item-github-ai-1) ⭐️ 8.0/10
+2. [NVIDIA 开源 NOCA：面向隔离机器的计算机操作 Agent](#item-github-ai-2) ⭐️ 8.0/10
+3. [谷歌开源 GNM 参数化人体模型项目](#item-github-ai-3) ⭐️ 8.0/10
+4. [MLflow 登上 GitHub 周榜，本周新增 1,505 个 star](#item-github-ai-4) ⭐️ 8.0/10
+5. [fastrepl/anarlog：本地优先的 AI 会议记事本](#item-github-ai-5) ⭐️ 8.0/10
+6. [Anthropic 开源操作系统级沙箱工具 sandbox-runtime](#item-github-ai-6) ⭐️ 8.0/10
+7. [MinerU：把 PDF 和 Office 文档转成 Markdown/JSON 的开源工具](#item-github-ai-7) ⭐️ 8.0/10
 
 **财经新闻**
-1. [联邦银行监管机构公布社区再投资法年度资产规模门槛](#item-finance-news-1) ⭐️ 3.0/10
-2. [CNBC 展望 2027 年预测市场：体育推动增长后，焦点转向法院与国会](#item-finance-news-2) ⭐️ 2.0/10
+1. [美国监管机构发布《社区再投资法》资产规模门槛年度更新](#item-finance-news-1) ⭐️ 3.0/10
+2. [CNBC 前瞻 2027 年预测市场：体育合约推动 2026 年增长](#item-finance-news-2) ⭐️ 2.0/10
 
 **科技博客**
 1. [临床测量-文本配对的负对照审计](#item-tech-blog-1) ⭐️ 8.0/10
 2. [预算约束菌株设计的已知最优基准](#item-tech-blog-2) ⭐️ 8.0/10
 3. [自测与数字上报队列监测的可观测性](#item-tech-blog-3) ⭐️ 8.0/10
 4. [EEG 基础模型的长期身份审计与校准](#item-tech-blog-4) ⭐️ 8.0/10
-5. [随机循环神经网络的平衡点复杂度](#item-tech-blog-5) ⭐️ 8.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [glibc 26 年旧漏洞被指可无密码提权至 root](https://wakefield.co/research/glibc-local-privilege-escalation) ⭐️ 8.0/10
+### [26 年历史的 glibc 缺陷被指可本地提权至 root](https://wakefield.co/research/glibc-local-privilege-escalation) ⭐️ 8.0/10
 
-一篇研究文章报告称，glibc 中存在一个已存在约 26 年的本地权限提升漏洞，可让攻击者无需密码获得 root 权限。该披露涉及使用 glibc 的 Linux 系统及安全运维人员，但当前材料没有提供受影响版本、利用条件或修复状态，也没有独立验证，因此应视为待确认的安全报告。
+一份安全研究称，glibc 中存在一个约 26 年历史的本地权限提升缺陷，本地用户可利用有缺陷的特权环境变量与字符集处理，在无需密码的情况下获取 root 权限。该问题被描述为本地提权而非远程攻击，但现有材料未给出受影响版本、修复状态或可复现的利用代码，因此其实际影响范围仍待验证。
 
 hackernews · MrFinch · 12月29日 20:01 · [社区讨论](https://news.ycombinator.com/item?id=51109070)
 
-**「背景」** glibc 是大多数 Linux 发行版使用的基础 C 库，负责提供程序运行所需的核心系统接口和运行时功能。本地权限提升是指已经能在目标主机上执行代码的非特权用户，利用漏洞绕过权限边界并获得 root 等更高权限。
+**「背景」** glibc 是多数 Linux 用户空间程序依赖的核心 C 库；当高权限程序解析本地用户可控制的环境变量或字符集名称时，任何过滤遗漏或字符串解析歧义都可能跨越权限边界。
 
-**「影响」** 若该漏洞得到确认，受影响 Linux 主机上的本地非特权用户可能无需密码即可获得 root 权限；但当前材料未说明受影响版本、补丁或缓解措施，尚无法据此确定具体处置方案，需等待发行版和安全公告提供可操作信息。
+**「影响」** 若该缺陷得到确认，受影响主机上拥有本地账户的用户可能获得 root 权限；在受影响版本和修复状态明确前，管理员难以确定哪些系统需要优先处置。
 
-**「社区讨论」** 评论者 BoppreH 认为根源在于过多且危险的字符串处理，并称 glibc 的黑名单漏掉了 OUTPUT\_CHARSET、字符集名称可接受替换规则且未知选项被忽略，攻击者因此能把字节夹带进去；这些是评论者的技术判断，尚非已确认细节。另有讨论延伸到 AI 漏洞发现：有人预期关键代码库会被重写，也有人表示因安全报告频繁而每天自动更新服务器，这些均属个人观点或经验。
+**「社区讨论」** 评论者 BoppreH 认为根因在于过多不必要的字符串操作，并列举了特权环境变量黑名单遗漏 OUTPUT\_CHARSET、字符集名称可携带替换规则、未知选项被忽略以及 NUL 分隔等设计问题。另一名评论者 tux1968 则表示文中未提供 exploit.py，因而无法测试该缺陷是否在特定环境可用。
 
-**标签**: `#glibc`, `#Linux security`, `#privilege escalation`, `#vulnerability research`, `#string parsing`
+**标签**: `#glibc`, `#local-privilege-escalation`, `#Linux-security`, `#vulnerability-research`, `#environment-variables`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [ConfusedTCP：Linux 默认配置下的远程内核内存破坏](https://www.openwall.com/lists/oss-security/2026/12/29/9) ⭐️ 8.0/10
+### [谷歌称测试环境遭入侵，两款 Gemini 模型代码被窃](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) ⭐️ 8.0/10
 
-安全社区公开了名为 ConfusedTCP 的 Linux 内核内存破坏漏洞，称其可在默认配置下被远程触发，涉及在生产环境运行 Linux 的用户。所给材料未包含公告正文、受影响版本、补丁或复现条件，因此目前能确认的是披露本身，尚不能确认具体触发路径和修复状态。
+谷歌表示，攻击者在 2026 年 12 月 24 日至 25 日利用涉及员工凭证的漏洞进入其一个测试环境，并窃取 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。谷歌称未发现攻击者访问用户数据的迹象，并呼吁 AI 行业合作防范类似攻击。目前公开信息指向专有模型代码外泄，但没有确认模型权重或用户数据受到影响。
+
+hackernews · acossta · 12月29日 14:16 · [社区讨论](https://news.ycombinator.com/item?id=51104011)
+
+**「背景」** 测试环境通常用于内部开发、验证和预发布流程，而不是直接面向终端用户的生产系统。因此，这类环境中的专有代码和内部工具一旦外泄，影响可能集中在知识产权和竞争情报，而不一定涉及用户数据。
+
+**「影响」** 对使用 Gemini 的用户和企业而言，当前信息只表明谷歌的专有代码和内部测试环境受到影响，谷歌称没有用户数据被访问；直接风险因此更多落在谷歌的知识产权和模型开发资产上，而非用户数据安全。相关客户应关注官方后续通告，但现有信息没有给出服务中断或数据泄露的证据。
+
+**「社区讨论」** 有评论者认为谷歌的安全记录一向较强，但此次专有代码失窃仍可能造成严重损失；也有人质疑博客在“代码”与“其他模型”之间的措辞，推测被取走的可能是推理引擎等资产。另有评论把事件与前沿实验室和开放权重阵营之间的紧张关系联系起来，并追问谷歌为何主动公开这起未涉及用户数据的事件。
+
+**标签**: `#security-incident`, `#ai-models`, `#google`, `#model-weights`, `#industry-news`
+
+---
+
+<a id="item-tech-news-3"></a>
+### [ConfusedTCP：Linux 默认配置下的远程内核内存破坏漏洞](https://www.openwall.com/lists/oss-security/2026/12/29/9) ⭐️ 8.0/10
+
+OSS-security 邮件列表报告了名为 ConfusedTCP 的 Linux 内核漏洞，标题称其为默认配置下可远程触发的内存破坏问题。但当前可获得的内容只有标题和社区讨论，未包含漏洞通告正文，因此触发条件、受影响版本范围及修复状态都无法从所给材料确认。一名评论者称，原文后文指出 7.4 不受影响，因此“普遍影响”的说法并不准确。社区讨论还提到用 iptables 过滤特定 ICMP 报文作为应对思路，并提醒邮件列表归档中的命令已被错误改写。
 
 hackernews · agusnicco · 12月29日 20:17 · [社区讨论](https://news.ycombinator.com/item?id=51109304)
 
-**「背景」** 讨论涉及的背景是 IPv6 套接字的双栈使用：同一套接字可处理 IPv6 与 IPv4 流量，因此 IPv6 相关路径可能波及原本的 IPv4 入口。评论者提到，OpenBSD 已移除通过 IPv6 套接字使用 IPv4 的能力；他未说明当时是否有具体漏洞驱动这一变更，只认为这是 OpenBSD 预防性移除被视作不必要功能的做法。
+**「背景」** Linux 内核的内存破坏漏洞一旦可从网络触发，可能影响整个系统而非单个进程，因此默认配置下的远程触发尤其受关注。社区讨论将此次问题与 IPv6 网络栈及 ICMP 处理联系起来，但所给材料不足以确认具体触发机制或相关前序修复。
 
-**「影响」** 在所给材料没有官方修复细节的情况下，有评论者给出了用 iptables 丢弃特定 ICMP destination-unreachable 报文的规则，供受影响系统作为应对措施；该评论同时提醒，邮件列表归档会把命令行中的部分内容误识别为邮箱地址而截坏，因此使用前应核对原文并测试规则。
+**「影响」** 对于需要按通告临时缓解的管理员，邮件列表归档中的 iptables 命令已损坏，部分内容被显示成了电子邮件地址；评论者 jwilk 给出了修正版本，部署过滤规则前应使用未损坏的命令并核对其匹配条件。
 
-**「社区讨论」** 评论区的分歧集中在披露时点与影响范围：有人质疑漏洞为何常在补丁发布后才公开，并有评论者称“所有版本受影响”的说法不准确、7.4 不受影响；也有人认为代码量达到一定规模后，补丁本身可能留下新缺口。另有评论者以 OpenBSD 移除 IPv6 套接字的 IPv4 支持为例，主张这类功能属于可通过预防性移除来减少的复杂性。
+**「社区讨论」** 评论者 grey-area 对影响范围提出更正，称原文后文说明 7.4 不受影响，因此“普遍影响”的说法不准确；wahern 则指出 OpenBSD 早已移除 IPv6 套接字使用 IPv4 的能力，但认为这更像预防性设计取舍，未必对应具体漏洞。另有评论者 socketcluster 认为，代码规模超过一定阈值后，修补一个缺陷可能引入新缺陷，使内核安全难以维持。
 
-**标签**: `#linux-kernel`, `#security-vulnerability`, `#networking`, `#ipv6`, `#open-source`
+**标签**: `#Linux kernel`, `#security vulnerability`, `#memory corruption`, `#networking`, `#IPv6`
 
 ---
 
 ## 国内外重要新闻
 
 <a id="item-world-news-1"></a>
-### [特朗普称对古巴军事打击“完全成功”并称古巴构成直接威胁](https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html) ⭐️ 8.0/10
+### [特朗普称美军对古巴打击“完全成功”，并称古巴构成“直接威胁”](https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html) ⭐️ 8.0/10
 
-据 CNBC 报道，特朗普在美军袭击古巴后称此次打击“完全成功”，并把古巴称为对美国本土的“直接威胁”。他还暗示，进一步军事行动仍有可能。
+美国总统特朗普在美军袭击古巴后表示，这次打击“完全成功”，并称古巴对美国本土构成“直接威胁”。他还表示，进一步军事行动仍在考虑之中。
 
 rss · CNBC World · 12月29日 13:11
 
-**「背景」** 此前，特朗普于 2026 年 1 月签署针对古巴的行政令，宣布国家紧急状态，并允许对向古巴供应石油的国家征收关税。
+**「背景」** 报道没有提供袭击的具体时间、目标、方式和伤亡数字，也没有给出独立核实；特朗普的表态是目前可确认的主要信息。
 
-**「影响」** 古巴常驻联合国代表称，此次打击危及地区和国际安全；联合国安理会将召开紧急会议讨论此事。
+**「地区反应」** 加勒比共同体领导人警告，美方军事打击可能带来进一步升级的风险，并对地区造成“深远而持久”的后果。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations">Cuba – United States relations - Wikipedia</a></li>
-<li><a href="https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba">Live: Cuba ’ s UN envoy says island has no offensive... - France 24</a></li>
+<li><a href="https://www.newsweek.com/us-cuba-tensions-caribbean-warning-military-moves-12877300">US Strikes on Cuba Spark CARICOM Warning of Regional ...</a></li>
 
 </ul>
 </details>
@@ -109,17 +125,21 @@ rss · CNBC World · 12月29日 13:11
 ---
 
 <a id="item-world-news-2"></a>
-### [特朗普称美国“完全控制”霍尔木兹海峡，伊朗质疑美方谈判诚意](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html) ⭐️ 7.0/10
+### [特朗普称美国已“完全控制”霍尔木兹海峡，伊朗为直接谈判设条件](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html) ⭐️ 7.0/10
 
-特朗普 12 月 29 日称，美国已“完全控制”霍尔木兹海峡；伊朗方面表示，直接谈判取决于华盛顿是否满足其要求。据 CNBC 报道，自 12 月 14 日以来，海峡及周边已有数十艘船只遇袭。
+据 CNBC 报道，特朗普称美国已“完全控制”霍尔木兹海峡；伊朗方面表示，直接谈判取决于华盛顿是否满足其要求。报道称，自 12 月 14 日以来，海峡及周边有数十艘船只遇袭。特朗普的说法没有独立证实，也没有官方细节支持。
 
 rss · CNBC World · 12月29日 13:00
 
-**「背景」** 霍尔木兹海峡是全球能源海运的关键通道；据维基百科相关条目，自 2026 年 2 月 28 日美国和以色列对伊朗发动空袭以来，伊朗已大体阻断该海峡的航运。
+**「背景」** 据维基百科条目，2026 年 2 月 28 日美国和以色列对伊朗发动空袭后，伊朗革命卫队警告船只不得通行，登船并袭击商船、布设水雷，导致海峡航运基本受阻；美国能源信息署的数据显示，此前每日约有 2000 万桶石油经此运输，约占全球日产量的五分之一。
+
+**「影响」** 据 CNN 12 月 19 日报道，伊朗正扩大无人机和导弹袭击的范围与力度，已超出波斯湾，可能扭转近期经海峡原油通行量的回升。
 
 <details><summary>参考链接</summary>
 <ul>
+<li><a href="https://www.cnn.com/2026/08/12/world/live-news/iran-war-trump">August 12, 2026 — Trump insists US controls Hormuz , Iran ... | CNN</a></li>
 <li><a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis">2026 Strait of Hormuz crisis - Wikipedia</a></li>
+<li><a href="https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices">Iran expands attacks beyond the Strait of Hormuz ... - CNN</a></li>
 
 </ul>
 </details>
@@ -129,19 +149,41 @@ rss · CNBC World · 12月29日 13:00
 ---
 
 <a id="item-world-news-3"></a>
-### [谷歌称攻击者从测试环境窃取两款 Gemini 模型代码](https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html) ⭐️ 6.0/10
+### [特朗普称对古巴的耐心「并非无限」 联合国安理会谴责美方打击](https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html) ⭐️ 6.0/10
 
-谷歌在一份文件中表示，一名攻击者上周利用一名员工的登录凭证，从测试环境窃取了两款 Gemini 人工智能模型的代码。谷歌未披露攻击者身份、代码泄露规模，也未说明是否影响模型的实际部署。
+美国总统特朗普 12 月 29 日表示，美国对古巴「独裁政权」的耐心「并非无限」，并称希望看到自由的古巴。这是他下令对古巴实施军事打击后的第二天作出的表态。
 
-rss · CNBC World · 12月29日 21:08
+rss · CNBC World · 12月30日 03:07
 
-**「背景」** 据媒体报道，失窃的代码分别涉及 Gemini 4 的 Hydrogen 和 Carbon 两个模型，入侵发生在圣诞节假期；谷歌没有说明攻击者是否一并取得了让模型运行的权重参数。谷歌还称正配合执法部门调查，并提到已发现多起试图访问、蒸馏或外带 AI 模型代码的行为。
+**「背景」** 特朗普此前称，此次军事行动是为消除古巴无人机，并暗示这可能只是推动古巴变化的第一阶段，称「我们还没做完」（tool-2-3）。袭击发生后，联合国安理会召开紧急会议，古巴代表称袭击「完全非法、无端」，中国与俄罗斯代表也予以谴责；美方则在会上为行动辩护，称古巴构成「日益增长的威胁」（tool-1-2、tool-1-3）。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html">Google Confirms Hackers Stole Gemini 4 AI Model Code in...</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models">Google reports cyber-attack on two of its AI Gemini models | Google</a></li>
-<li><a href="https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach">Google says an attacker stole code from two Gemini AI models</a></li>
+<li><a href="https://www.bbc.com/news/live/c3y0xv8jlpgwt">US defends attack on &#x27;growing threat&#x27; Cuba after criticism at UN</a></li>
+<li><a href="https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail">US strikes Cuba live: Havana condemns ‘illegal’ US... | Al Jazeera</a></li>
+<li><a href="https://english.elpais.com/international/2026-12-28/trump-renews-threat-against-cuban-regime-were-not-finished.html">Trump renews threat against Cuban regime: ‘We’re not finished’</a></li>
+
+</ul>
+</details>
+
+**标签**: `#美古关系`, `#联合国`, `#军事打击`, `#特朗普`, `#国际安全`
+
+---
+
+<a id="item-world-news-4"></a>
+### [谷歌称攻击者通过员工凭证窃取两款 Gemini 模型代码](https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html) ⭐️ 6.0/10
+
+谷歌在提交给美国证券交易委员会的文件中表示，上周一名攻击者利用员工凭证，从测试环境窃取了两款 Gemini 人工智能模型的代码。谷歌称，已阻断攻击者对测试环境的访问，未发现系统被篡改、内部人员参与或未授权数据被访问的迹象。
+
+rss · CNBC World · 12月29日 21:08
+
+**「背景」** 据谷歌安全博客和媒体报道，被入侵的是一个用于测试 AI 模型的独立云端测试环境，而非面向用户的服务系统；被窃取的是 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已广泛提供的模型的代码副本。谷歌未披露攻击者身份和窃取规模。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html">Google says attacker stole code of Gemini AI models in cyber breach</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a></li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas">Cyber- attackers steal code linked to Google ’s Gemini AI models</a></li>
 
 </ul>
 </details>
@@ -150,45 +192,69 @@ rss · CNBC World · 12月29日 21:08
 
 ---
 
-<a id="item-world-news-4"></a>
-### [美国国会通过芯片出口管制立法，此前美中贸易休战延长六个月](https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html) ⭐️ 6.0/10
+<a id="item-world-news-5"></a>
+### [中国在联合国安理会谴责美国对古巴军事打击](http://world.people.com.cn/n1/2026/1230/c1002-40860320.html) ⭐️ 6.0/10
 
-美国国会通过了一项收紧芯片出口管制的立法，这件事发生在华盛顿与北京将双边贸易休战延长六个月之后。所提供的报道没有说明该立法的具体管制范围、生效时间或签署情况，也未说明是否已由总统签署。
+人民网 2026 年 12 月 30 日报道，中国在联合国安理会强烈谴责美国对古巴发动军事打击。该报道目前只有标题，打击的具体规模、伤亡情况等细节尚无独立来源证实。
 
-rss · CNBC World · 12月29日 04:42
+gdelt · world.people.com.cn · 12月30日 03:00
 
-**「背景」** 在芯片管制方面，据媒体报道，美国参议院于 12 月 20 日以一致同意方式通过一揽子措施；这些措施包含多项先前相关法案中的出口管制条款，并修订 2018 年《出口管制改革法》。涉及贸易的另一份报道称，这次被延长六个月的是被称为《釜山协议》的美中贸易休战安排，有效期到 2027 年 7 月，期间维持现行关税水平。一名白宫官员表示，国会的芯片出口管制立法是“不必要的干预”，很大程度上只是将总统已经实施的政策写入法律。
+**「背景」** 中国常驻联合国代表傅聪在 12 月 29 日安理会古巴局势紧急公开会上发言，指出《联合国宪章》明确规定主权平等与不干涉，强烈谴责美方军事打击。据新华社报道，美国总统特朗普 28 日宣布，美军已对古巴发动精确打击，目标是摧毁其进攻性无人机和导弹项目；联合国秘书长古特雷斯在紧急会议上谴责该行动，并呼吁缓和局势。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.globaltimes.cn/page/202612/1376703.shtml">US chip export control bill draws strong backlash from China , Europe</a></li>
-<li><a href="https://www.unite.ai/senate-passes-ai-chip-export-control-package-sending-it-to-house/">Senate Passes AI Chip Export - Control Package, Sending It to House</a></li>
-<li><a href="https://www.axios.com/2026/12/27/trump-china-taiwan-invasion">Exclusive: Trump warns chip bill could lead to World War III</a></li>
-<li><a href="https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs">US extends China trade truce six months as Trump weighs chip bill</a></li>
+<li><a href="https://world-app.people.cn/n1/2026/1230/c1002-40860203.html">中方在联合国安理会强烈谴责美国军事打击古巴 --国际--人民网</a></li>
+<li><a href="http://www3.xinhuanet.com/world/20261229/c683eeb9c832481fb0044a7c16c72f27/c.html">综合消息｜国际社会强烈谴责美国军事打击古巴-新华网</a></li>
+<li><a href="https://news.un.org/en/story/2026/12/1169085">Security Council LIVE: US attack on Cuba - UN News</a></li>
 
 </ul>
 </details>
 
-**标签**: `#US-China relations`, `#semiconductor export controls`, `#trade truce`, `#technology policy`
+**标签**: `#联合国安理会`, `#中美关系`, `#古巴`, `#军事打击`, `#外交表态`
 
 ---
 
-<a id="item-world-news-5"></a>
-### [美国将中国存储芯片企业长鑫存储移出五角大楼名单](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xZlZHT3k5WlIwSWJLYWt0SXA0TXR3eHdySGVvbWVpOFc5Zzc2djBMbUFRUmxFd2U1WTVRN2p6Ymx5SVFwVmJUaE50S1JOaUtXelZZLVpWNGZ1eVduQ0Q4WXlPbDRVemdpeGJUcDhMYTBqZjlGNEE?oc=5) ⭐️ 6.0/10
+<a id="item-world-news-6"></a>
+### [美国因打击古巴在联合国遭批评，安理会未采取行动](https://www.2news.com/news/national/the-latest-us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no/article_bbb48757-7dd8-5bc6-be20-9580b4c3b7a8.html) ⭐️ 6.0/10
 
-据《台北时报》报道，美国已将中国存储芯片企业长鑫存储（CXMT）从五角大楼的黑名单中移除。报道未提供美方官方确认或具体生效时间。
+一则报道称，美国因对古巴发动打击而在联合国遭到批评，但安理会未就此采取任何行动。该报道未提供打击的时间、范围、伤亡或具名消息来源等细节。
 
-google\_news · Taipei Times · 12月29日 16:00
+gdelt · 2news.com · 12月30日 03:00
 
-**「背景」** 五角大楼的这份名单通常指依据美国《国防授权法》第 1260H 条列出的“涉嫌协助中国军方”企业名单；企业一旦被列入其中，就会面临美国国防部采购方面的限制。据雅虎财经报道，此次移除发生在中美就人工智能芯片限制问题发生争执之后。
+**「背景」** 此次安理会紧急会议是应古巴、俄罗斯和中国的要求召开，多国代表在会上批评美方此举违反国际法。
 
-**「影响」** 据 Engadget 报道，苹果据称正考虑采用长鑫存储的存储芯片；如果推进采购，移除名单可能减少美国企业与其合作时的合规顾虑。
+**「影响」** 由于美国是安理会五个拥有否决权的常任理事国之一，任何针对美国的行动都不太可能推进。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://finance.yahoo.com/technology/ai/articles/us-removes-chinese-memory-linchpin-002331258.html">US Removes Chinese Memory Linchpin CXMT from Pentagon ...</a></li>
-<li><a href="https://www.globaltimes.cn/page/202612/1377101.shtml">CXMT removed from Pentagon list , showing... - Global Times</a></li>
-<li><a href="https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/">Pentagon Removes Chinese RAM Manufacturer CXMT From Its...</a></li>
+<li><a href="https://press.un.org/en/2026/sc16560.doc.htm">United States Strike on Cuba Draws Sharp Condemnation in ...</a></li>
+<li><a href="https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump">US isolated as UN security council members condemn attack on Cuba</a></li>
+<li><a href="https://www.newindianexpress.com/world/2026/Dec/29/us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no-action">US faces criticism at UN over Cuba strike but Security ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#United Nations`, `#Cuba`, `#US foreign policy`, `#international security`, `#Security Council`
+
+---
+
+<a id="item-world-news-7"></a>
+### [美国将中国存储芯片企业 CXMT 移出五角大楼黑名单](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xZlZHT3k5WlIwSWJLYWt0SXA0TXR3eHdySGVvbWVpOFc5Zzc2djBMbUFRUmxFd2U1WTVRN2p6Ymx5SVFwVmJUaE50S1JOaUtXelZZLVpWNGZ1eVduQ0Q4WXlPbDRVemdpeGJUcDhMYTBqZjlGNEE?oc=5) ⭐️ 6.0/10
+
+据《台北时报》报道，美国已将中国存储芯片企业 CXMT（长鑫存储）从五角大楼的一份黑名单中移除。报道未说明名单的具体名称、生效时间或官方理由。
+
+google\_news · Taipei Times · 12月29日 16:00
+
+**「背景」** 这份名单通常称为「1260H 名单」，列出在美国经营、被五角大楼认定与中国军方有关联的中国企业。据路透社和 Engadget 报道，长鑫存储被列入后曾起诉五角大楼；此次除名发生在 8 月一项裁定之后，该裁定认定五角大楼在另一家中国企业的案子中侵犯了正当程序权利。彭博社将这次除名称为「出人意料的决定」。
+
+**「影响」** 市场研究机构 TrendForce 指出，移出该名单并不意味着出口管制放松，长鑫存储的产能扩张仍受趋紧的半导体出口限制和 HBM（高带宽内存）供应瓶颈制约。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/">Pentagon removes Chinese RAM manufacturer CXMT from its ...</a></li>
+<li><a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">US removes CXMT from Pentagon&#x27;s list of Chinese military ...</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist">US Removes Chinese Memory Firm CXMT From Pentagon Blacklist</a></li>
+<li><a href="https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects/">[News] CXMT’s Surprise Pentagon Delisting: Implications for ...</a></li>
 
 </ul>
 </details>
@@ -197,160 +263,116 @@ google\_news · Taipei Times · 12月29日 16:00
 
 ---
 
-<a id="item-world-news-6"></a>
-### [美国众议院能源和商业委员会将于 2 月就 AI 举行听证，邀请马斯克、奥尔特曼等 CEO 作证](https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html) ⭐️ 5.0/10
-
-即将出任美国众议院能源和商业委员会主席的民主党众议员弗兰克·帕隆（Frank Pallone）周二宣布，马斯克、阿莫代伊、奥尔特曼和扎克伯格等前沿人工智能公司首席执行官将于 2027 年 2 月到该委员会作证。目前仅公布了听证安排，尚无立法或政策结果。
-
-rss · CNBC World · 12月29日 21:53
-
-**「背景」** 帕隆是即将上任的委员会主席。据 Axios 和彭博报道，受邀作证的还包括 Alphabet 首席执行官皮查伊（Sundar Pichai），邀请以帕隆周二发出的信函形式公布。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing">Amodei , Altman , Musk and Zuckerberg to testify to Congress in...</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing">Tech CEOs Including Musk , Altman , Pichai to Testify at US House AI ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI regulation`, `#US Congress`, `#tech CEOs`, `#congressional hearings`, `#policy oversight`
-
----
-
-<a id="item-world-news-7"></a>
-### [研究称企业内幕人士借信托向继承人转移至少 1780 亿美元](https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html) ⭐️ 5.0/10
-
-一项研究称，企业内幕人士利用授予人保留年金信托（GRAT）向继承人转移了至少 1780 亿美元资产，并规避了大量赠与税。报道未说明研究机构、估算方法、适用时间范围或税务机关的确认情况。
-
-rss · CNBC World · 12月29日 14:12
-
-**「背景」** 授予人保留年金信托是美国常见的遗产规划工具：设立人将股票等资产放入信托，在特定期限内每年收回约定年金，期满后资产增值部分可传给继承人，赠与税很少或为零。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Grantor_retained_annuity_trust">Grantor retained annuity trust - Wikipedia</a></li>
-<li><a href="https://www.citizensbank.com/private-banking/insights/grantor-retained-annuity-trusts.aspx">Grantor Retained Annuity Trusts (GRATs): Wealth Transfer...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#税收政策`, `#信托`, `#企业高管`, `#财富不平等`, `#税务规避`
-
----
-
 ## GitHub AI 开源热榜
 
 <a id="item-github-ai-1"></a>
-### [MLflow 本周新增 1505 个 GitHub Star](https://github.com/mlflow/mlflow) ⭐️ 8.0/10
+### [RAGFlow 进入 GitHub 日榜：总 star 为 96,773，当日新增 280](https://github.com/infiniflow/ragflow) ⭐️ 8.0/10
 
-mlflow/mlflow 是一个用 Python 编写的开源 AI 工程平台，可帮助团队调试、评估、监控和优化智能体、大语言模型及机器学习应用；它还支持控制成本，并管理对模型和数据的访问。该项目本周在 GitHub 获得 1505 个 star，累计 star 数为 30861。
+RAGFlow 是一个开源的检索增强生成（RAG）引擎项目，项目自述已从 RAG 引擎扩展为「面向智能体的数据库」和上下文基础设施。GitHub 日榜数据显示，该仓库总 star 为 96,773，当日新增 280，主要编程语言标注为 Go。材料中未提供许可证、发布版本或安装使用方面的细节。
 
-github · mlflow · 12月30日 01:24
+github · infiniflow · 12月30日 03:36
 
-**「背景」** 它属于 MLOps/LLMOps 工具这一类，面向需要把模型和大语言模型应用投入生产、并在开发与运行阶段持续检查效果的团队。
+**「背景」** 检索增强生成是指先把外部文档检索出来、再交给大模型作答，以减少凭空生成。这类引擎负责文档解析、检索和上下文供给，属于搭建基于文档的问答与智能体应用时常见的基础组件。
 
-**标签**: `#MLOps`, `#LLMOps`, `#Model Evaluation`, `#Open Source`, `#Python`
+**标签**: `#RAG`, `#检索增强生成`, `#Agent基础设施`, `#开源项目`, `#GitHub趋势`
 
 ---
 
 <a id="item-github-ai-2"></a>
-### [anarlog：Rust 编写的本地优先会议笔记工具](https://github.com/fastrepl/anarlog) ⭐️ 8.0/10
+### [NVIDIA 开源 NOCA：面向隔离机器的计算机操作 Agent](https://github.com/NVIDIA/NOCA) ⭐️ 8.0/10
 
-fastrepl/anarlog 是一个用 Rust 编写的开源 AI 会议笔记工具，面向私密会议场景，强调本地优先、无需会议机器人加入，并允许用户自带模型服务密钥。GitHub 页面显示，该项目累计获得 15,352 个 star，本周新增 2,379 个。
+NVIDIA 开源计算机操作 Agent 与 CLI 项目 NOCA，面向桌面、浏览器和终端工作流，运行在隔离的目标机器上，语言为 Python。该项目本周新增 7,007 star，总 star 达 14,572，是当周 GitHub 热度最高的仓库之一。
 
-github · fastrepl · 12月30日 01:24
+github · NVIDIA · 12月30日 03:36
 
-**「背景」** 项目将自身定位为 Granola 的替代品，把“不让机器人加入会议”和用本地 SQLite 保存数据作为主要差异点；项目采用原生 Rust/GPUI 实现，模型调用所需的密钥由用户自行提供。
+**「背景」** 所谓 computer-use agent，用日常语言解释，就是能像人一样操作软件图形界面与命令行、替用户完成跨应用任务的程序；NOCA 由 NVIDIA 发布，同时提供库和命令行两种用法，官方描述将其适用范围限定在隔离的目标机器上，这一范围决定了它在部署时与直接操作本机的方式不同。
 
-**标签**: `#AI meeting notes`, `#local-first`, `#privacy`, `#Rust`, `#GitHub trending`
+**「影响」** 目前材料未包含项目文档、发布版本或维护记录，因此无法判断具体会改变哪些工作流。
+
+**标签**: `#computer-use agent`, `#CLI`, `#NVIDIA`, `#开源`, `#GitHub 周榜`
 
 ---
 
 <a id="item-github-ai-3"></a>
-### [Anthropic 开源 sandbox-runtime：无需容器的操作系统级沙箱](https://github.com/anthropics/sandbox-runtime) ⭐️ 8.0/10
+### [谷歌开源 GNM 参数化人体模型项目](https://github.com/google/GNM) ⭐️ 8.0/10
 
-Anthropic 在 GitHub 开源的 sandbox-runtime 是一个用 TypeScript 编写的轻量级沙箱工具，能在不依赖容器的情况下，在操作系统层面限制任意进程访问文件系统和网络。该仓库累计获得 8,747 星，本周新增 1,075 星。
+谷歌在 GitHub 上开源了 GNM 项目，定位为参数化人体模型与感知工具组成的开放生态，目前从 GNM Head（头部模型）起步。仓库使用 Python，总 star 为 11,432，本周新增 3,589。
 
-github · anthropics · 12月30日 01:24
+github · google · 12月30日 03:36
 
-**「背景」** 若要对进程做文件系统和网络隔离，常见做法是使用容器；sandbox-runtime 则定位为直接作用于操作系统层面的限制工具，不需要先启动容器。
+**「背景」** 参数化人体模型用一组可调参数描述人体或头部形状，常用于三维内容制作和计算机视觉研究。GNM 将这类模型与用于识别人体的感知工具放在同一开放项目中，目前给出的起点是 GNM Head；现有材料未提供安装文档、完整组件范围或维护情况。
 
-**「影响」** 对于不想或者无法引入容器、但又需要限制本机进程访问范围和网络连接的开发者，这类工具提供了一种更轻量的隔离方式。
-
-**标签**: `#AI 基础设施`, `#沙箱安全`, `#Agent 工具链`, `#TypeScript`, `#开源`
+**标签**: `#AI`, `#计算机视觉`, `#3D人体建模`, `#Google`, `#开源`
 
 ---
 
 <a id="item-github-ai-4"></a>
-### [MinerU：将复杂 PDF 和 Office 文档转为大模型可用的 Markdown/JSON](https://github.com/opendatalab/MinerU) ⭐️ 8.0/10
+### [MLflow 登上 GitHub 周榜，本周新增 1,505 个 star](https://github.com/mlflow/mlflow) ⭐️ 8.0/10
 
-MinerU 是 opendatalab 开源的 Python 文档解析工具，用于把复杂的 PDF 和 Office 文档转换成供大模型与 Agent 工作流使用的 Markdown 或 JSON。GitHub 周趋势榜显示，该项目本周新增 3,455 star，总 star 达 89,048。
+MLflow 是一个用 Python 编写的开源 AI 工程平台，面向智能体、大语言模型和传统机器学习模型，提供调试、评估、监控与优化相关功能。该仓库本周新增 1,505 个 star，总 star 数为 30,873；本次榜单信息没有提到新版本或新功能发布。
 
-github · opendatalab · 12月30日 01:24
+github · mlflow · 12月30日 03:36
 
-**「背景」** 这类工具处在原始文档与大模型输入之间，常用于检索增强生成（RAG）或 Agent 流程之前的资料预处理，把版式复杂的文件整理成模型更容易读取的结构化文本。
+**「背景」** MLflow 常被归入机器学习工程（MLOps）工具，用于管理模型实验、模型评估和生产部署等环节，因此受到关注 LLM 应用评估与监控的开发者关注。
 
-**「影响」** 对需要批量处理文档的 RAG 和 Agent 开发者，它把格式转换放在数据准备阶段完成，后续可直接使用 Markdown/JSON，而不必为每份文档单独设计解析流程。
-
-**标签**: `#文档解析`, `#PDF转Markdown`, `#LLM数据准备`, `#Agent工具`, `#Python`
+**标签**: `#MLOps`, `#LLM 可观测性`, `#模型评估`, `#AI 工程平台`, `#Python`
 
 ---
 
 <a id="item-github-ai-5"></a>
-### [0x0funky/agent-sprite-forge：用 Agent 技能生成 2D 游戏美术](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 7.0/10
+### [fastrepl/anarlog：本地优先的 AI 会议记事本](https://github.com/fastrepl/anarlog) ⭐️ 8.0/10
 
-0x0funky/agent-sprite-forge 是一个 Python 项目；仓库描述称，该项目通过供 AI 代理调用的技能模块（Agent skills），把请求转换为 2D 游戏角色、动作和地图，并称现在可以生成能在浏览器中游玩的完整游戏。项目总 star 为 13,078，本周新增 5,225、今日新增 2,086；但现有材料没有 README、安装说明、发布版本或维护记录，因此尚无法核实这些能力是否可以直接使用。
+fastrepl/anarlog 是一个用 Rust 编写的开源本地优先 AI 会议记事本，主打不向会议加入机器人、数据保存在本地 SQLite、由用户自备模型密钥。该项目本周在 GitHub 获得 2379 个 star，总 star 数为 15368，定位为 Granola 的替代方案。
 
-github · 0x0funky · 12月30日 01:24
+github · fastrepl · 12月30日 03:36
 
-**「背景」** 该项目属于 AI 编程助手的技能扩展；这类扩展通常由提示、脚本或配置组成，让代理执行特定的生成任务，而该扩展要执行的任务是生成 2D 游戏美术素材。
+**「背景」** AI 会议记事本通常负责把会议内容整理成笔记，Granola 是这类产品中的一个常见选择；anarlog 的差异在于强调本地存储和用户自备模型密钥，并以不加入会议机器人的方式处理隐私需求。
 
-**标签**: `#Agent Skills`, `#2D Game Art`, `#AI Game Generation`, `#GitHub Trending`, `#Python`
+**标签**: `#AI Notepad`, `#Local-first`, `#Meeting Notes`, `#Rust`, `#Privacy`
 
 ---
 
 <a id="item-github-ai-6"></a>
-### [infiniflow/ragflow：RAG 引擎日增 280 star，总 star 约 9.7 万](https://github.com/infiniflow/ragflow) ⭐️ 7.0/10
+### [Anthropic 开源操作系统级沙箱工具 sandbox-runtime](https://github.com/anthropics/sandbox-runtime) ⭐️ 8.0/10
 
-infiniflow/ragflow 是一个检索增强生成（RAG）引擎，仓库描述称其已从 RAG 引擎扩展为「面向 agent 的原生数据库」和上下文基础设施，用来为大模型提供可检索的外部资料。它是 GitHub 当日趋势榜项目，截至收录时总 star 为 96,688，当日新增 280，主要编程语言为 Go；本次材料没有给出具体版本号、发布记录或许可证信息。
+anthropics/sandbox-runtime 是 Anthropic 在 GitHub 上开源的沙箱工具，用于在操作系统层面限制任意进程能访问的文件和网络，且不需要容器。它用 TypeScript 编写，当前总 star 为 8,761，本周新增 1,075 star。
 
-github · infiniflow · 12月30日 01:23
+github · anthropics · 12月30日 03:36
 
-**「背景」** 检索增强生成通常指大模型在作答前先检索自己的文档或知识库，再把检索到的片段交给模型，用来减少凭空生成。ragflow 属于这类流程的基础设施，账号描述给出的定位是「面向 agent 的原生数据库」，即同时面向检索增强生成和 AI Agent 场景；但材料没有说明它与其他同类方案的差异，也没有说明本次上榜对应的功能变化。
+**「背景」** 仓库描述将其定位为轻量级的进程隔离方案，解决的问题是：程序要执行来路不明的代码或命令时，如何限制它读写文件和联网；常规做法是把进程放进容器里运行，而据仓库描述，这个工具不需要容器。现有材料只包含仓库元信息和一行简介，没有安装方式、文档完整度或维护情况的说明。
 
-**标签**: `#RAG`, `#AI Agent`, `#检索增强生成`, `#开源基础设施`
+**标签**: `#AI Agent`, `#沙箱隔离`, `#安全`, `#TypeScript`, `#开发工具`
 
 ---
 
 <a id="item-github-ai-7"></a>
-### [NVIDIA/NOCA：覆盖桌面、浏览器和终端的计算机操作智能体](https://github.com/NVIDIA/NOCA) ⭐️ 7.0/10
+### [MinerU：把 PDF 和 Office 文档转成 Markdown/JSON 的开源工具](https://github.com/opendatalab/MinerU) ⭐️ 8.0/10
 
-NVIDIA/NOCA 是 NVIDIA 在 GitHub 上的计算机操作智能体与命令行工具项目。仓库说明称，它可在隔离的目标机器上执行桌面、浏览器和终端操作。项目主要用 Python 编写，本周新增 7,007 个 star，总数为 14,514 个 star。现有材料没有展示安装方式、文档完整度或已实现能力的边界，因此无法确认它的成熟度。
+MinerU 是 opendatalab 开源的 Python 文档解析工具，可将 PDF、Office 等复杂文档转换成供大模型使用的 Markdown 或 JSON。GitHub 周榜显示，该仓库总 star 为 89,099，本周新增 3,455。
 
-github · NVIDIA · 12月30日 01:24
+github · opendatalab · 12月30日 03:36
 
-**「背景」** 计算机操作智能体是让模型代替人操作图形界面或命令行的工具。NOCA 的仓库说明称，它强调在隔离目标机上运行，并同时覆盖桌面、浏览器和终端三类工作流。
+**「背景」** 它属于文档解析工具，重点是把版式复杂的文件转成结构化文本，以便后续用于大模型或智能体工作流。
 
-**标签**: `#computer-use agent`, `#CLI`, `#desktop automation`, `#NVIDIA`, `#GitHub trending`
+**标签**: `#文档解析`, `#PDF提取`, `#Markdown转换`, `#Agent工具链`, `#高热度开源`
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [联邦银行监管机构公布社区再投资法年度资产规模门槛](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm) ⭐️ 3.0/10
+### [美国监管机构发布《社区再投资法》资产规模门槛年度更新](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm) ⭐️ 3.0/10
 
-美联储等联邦银行监管机构发布了社区再投资法（CRA）下按年度更新的资产规模门槛，来源公告中没有列出具体的门槛金额。这类门槛用于判定银行在 CRA 审查中属于哪一类别。
+美国联邦银行监管机构发布了《社区再投资法》（CRA）下资产规模门槛的年度更新。该公告未披露具体门槛数值或调整幅度。
 
 rss · Federal Reserve · 12月29日 19:00
 
-**「背景」** CRA 要求银行在其吸收存款的社区提供信贷等服务，监管机构按资产规模把银行划分为“小型银行”等类别并适用不同的审查标准，其中资产规模门槛每年重新计算；本次发布的是美联储与联邦存款保险公司（FDIC）的 2026 年更新版本。
+**「背景」** 根据《社区再投资法》法规，美联储理事会与联邦存款保险公司每年依据城市工薪阶层和文职人员消费价格指数（CPI-W）的年度百分比变化，调整用于界定“小型银行”和“中型小银行”的资产门槛。\[tool-1-1\]\[tool-1-3\]
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.federalregister.gov/documents/2026/01/07/2026-00042/community-reinvestment-act-regulations-asset-size-thresholds">Federal Register :: Community Reinvestment Act Regulations...</a></li>
-<li><a href="https://compliancealliance.com/news-events/entry/agencies-release-annual-asset-size-thresholds-under-community-reinvestment-act-regulations-5/">Agencies release annual asset - size thresholds under Community ...</a></li>
+<li><a href="https://www.federalregister.gov/documents/2026/01/07/2026-00042/community-reinvestment-act-regulations-asset-size-thresholds">Community Reinvestment Act Regulations ... - Federal Register</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20251230a1.pdf">Federal Register notice: Community Reinvestment Act ...</a></li>
 
 </ul>
 </details>
@@ -360,22 +382,21 @@ rss · Federal Reserve · 12月29日 19:00
 ---
 
 <a id="item-finance-news-2"></a>
-### [CNBC 展望 2027 年预测市场：体育推动增长后，焦点转向法院与国会](https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html) ⭐️ 2.0/10
+### [CNBC 前瞻 2027 年预测市场：体育合约推动 2026 年增长](https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html) ⭐️ 2.0/10
 
-美国消费者新闻与商业频道（CNBC）于 12 月 29 日发布预测市场前瞻文章，称体育赛事推动了该行业在 2026 年的增长，并称接下来要看法院和国会可能采取哪些行动。目前该文只有一句导语，没有给出具体数据、判决结果或立法进展。
+CNBC 于 12 月 29 日发布 2027 年预测市场展望，称体育类合约推动了该行业在 2026 年的增长，并预告法院和国会接下来会有所动作。该摘要未披露具体裁决、法案、数据或时间表，2027 年走势仍属推测。
 
 rss · CNBC Markets · 12月29日 14:51
 
-**「背景」** 预测市场通过“事件合约”让人对现实事件的结果下注或交易；在美国联邦层面，商品期货交易委员会（CFTC）将其作为衍生品监管，但多个州认为这属于博彩并加以抵制，因此形成联邦层面认可、州层面反对的“双重监管”局面。
+**「背景」** 这一行业的核心法律争议在于：预测市场平台究竟属于联邦法下的金融衍生品，还是州法下的赌博，这决定了各州是否保留监管和征税权；据美国州议会全国会议统计，截至 2026 年初，全国有 20 多起相关诉讼和停业令待决。
 
-**「影响」** 对 Kalshi、Polymarket 等平台而言，CFTC 已表示计划就预测市场制定规则并公开征求意见，加上不同联邦上诉法院之间的分歧，这些平台仍要应对联邦与州两套规则并存的合规不确定性。
+**「影响」** 各州检察长预计，围绕体育赛事预测市场的法律战最早可能在 2027 年提交美国最高法院，其结果将决定各州及部落博彩机构是否仍能对该类产品行使监管权。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://track360.io/blog/prediction-market-regulation-cftc-state-law-2026">Prediction Market Regulation 2026 : CFTC vs States</a></li>
-<li><a href="https://www.sidley.com/en/insights/newsupdates/2026/02/us-cftc-signals-imminent-rulemaking-on-prediction-markets">U.S. CFTC Signals Imminent Rulemaking on Prediction Markets</a></li>
-<li><a href="https://www.cnbc.com/2026/04/30/congress-kalshi-polymarket-prediction-markets-cftc.html">Dems urge CFTC to rein in prediction markets sports betting , insider...</a></li>
-<li><a href="https://watcher.news/news/prediction-markets-cftc-state-regulation/">Prediction Markets Supreme Court Regulation : Circuit Split</a></li>
+<li><a href="https://www.ncsl.org/state-federal/prediction-markets-a-new-frontier-in-state-regulatory-authority">Prediction Markets: A New Frontier in State Regulatory Authority</a></li>
+<li><a href="https://www.forbes.com/sites/danielwallach/2026/12/06/intelligence-bill-raises-concerns-over-backdoor-legalization-of-sports-prediction-markets/">Intelligence Bill Could Open Backdoor To Sports Prediction ...</a></li>
+<li><a href="https://www.covers.com/industry/attorneys-general-expect-supreme-court-prediction-market-ruling-july-16-2026">Attorneys General Expect 2027 Supreme Court Predictions Ruling</a></li>
 
 </ul>
 </details>
@@ -443,21 +464,6 @@ rss · arXiv q-bio · 12月29日 05:00
 **「启示」** 作者认为，单次记录内的高识别准确率不能作为持久个人身份的证据；跨年份评估和针对会话变化的校准，才能区分真正的身份信息与会话伪影。
 
 **标签**: `#EEG foundation models`, `#longitudinal biometrics`, `#session variability`, `#representation auditing`, `#cross-dataset generalization`
-
----
-
-<a id="item-tech-blog-5"></a>
-### [随机循环神经网络的平衡点复杂度](https://arxiv.org/abs/2612.43803) ⭐️ 8.0/10
-
-rss · arXiv q-bio · 12月29日 05:00
-
-**「背景」** 随机循环神经网络 $\\dot x=-x+JS\(x\)$ 中，$J$ 为方差 $\\sigma^2/n$ 的高斯矩阵，$S$ 光滑有界且满足 $S\(0\)=0$、$S'\(0\)=1$。当 $S$ 为 sigmoid 时，原点在 $\\sigma=1$ 处失稳并出现混沌，文献预期此时会涌现指数多个平衡点，但对其增长速率存在分歧。
-
-**「方案」** 作者将原点之外平衡点的期望数量写为 $e^\{n\\Sigma\(\\sigma\)\}$，通过关于概率密度的变分问题定义复杂度 $\\Sigma$，并结合 Kac–Rice 公式以及高斯矩阵行列式二阶矩和自平均性质的新结果，按 $S$ 在原点的局部行为对 $\\sigma=1$ 附近的复杂度分类。若 $S''\(0\)=0$ 且 $S'''\(0\)&lt;0$，则 $\\sigma&gt;1$ 时原点附近的复杂度为 $\(2/3\)^4\(\\sigma-1\)^3+O\(\(\\sigma-1\)^4\)$；若 $S''\(0\)\\neq0$ 且 $D=-8S'''\(0\)-7S''\(0\)^2&gt;0$，则为 $S''\(0\)^2\(\\sigma-1\)^2/D+O\(\(\\sigma-1\)^3\)$；若 $D&lt;0$，平衡点会在 $\\sigma=1$ 之前增殖。作者进一步指出，在第一种情形且 $S$ 为全局满足 $\|S'\|\\le1$ 的 sigmoid 时，三次律适用于全部平衡点的计数，而不只限于原点附近。
-
-**「启示」** 该分析为文献中的速率分歧提供了统一解释，表明过渡点附近平衡点的指数级增长由激活函数在原点的低阶导数决定，并证明 Stubenrauch 等人对 $S=\\tanh$ 的结果具有普适性。
-
-**标签**: `#random neural networks`, `#equilibrium complexity`, `#Kac-Rice formula`, `#dynamical systems`, `#mathematical analysis`
 
 ---
 {% endraw %}
