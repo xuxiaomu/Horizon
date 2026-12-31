@@ -6,179 +6,196 @@ lang: zh
 ---
 
 {% raw %}
-<p class="hz-updated">更新于北京时间 2026-12-31 11:49</p>
+<p class="hz-updated">更新于北京时间 2026-12-31 19:12</p>
 
-> 从 130 条内容中筛选出 24 条重要资讯。
+> 从 137 条内容中筛选出 24 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [NIST 加密算法迁移项目列出后量子时间表](#item-tech-news-1) ⭐️ 8.0/10
-2. [40C3：终端转义序列可识别模拟器指纹](#item-tech-news-2) ⭐️ 8.0/10
-3. [Alphabet 称 Gemini 代码失窃“重大”，未说明权重是否被窃](#item-tech-news-3) ⭐️ 8.0/10
-4. [《How LLMs work》的直观可视化解读](#item-tech-news-4) ⭐️ 7.0/10
-5. [Ladybird 发布 Windows alpha 构建](#item-tech-news-5) ⭐️ 7.0/10
-6. [Terminal Graphics Kit：终端内嵌图形渲染框架](#item-tech-news-6) ⭐️ 7.0/10
-7. [USB-C 的隐性兼容问题与诊断工具](#item-tech-news-7) ⭐️ 7.0/10
+1. [NIST 公布加密算法分级弃用与后量子迁移时间表](#item-tech-news-1) ⭐️ 8.0/10
+2. [Ladybird 浏览器引擎现已提供 Windows 版本](#item-tech-news-2) ⭐️ 8.0/10
+3. [GitHub 仓库指控 Claude 遥测向 Sift Science 发送会话标题](#item-tech-news-3) ⭐️ 7.0/10
+4. [字节跳动推出 SeedWorld 可编程 4D 世界模型](#item-tech-news-4) ⭐️ 7.0/10
+5. [Anthropic 对 Claude Opus 5.6 的零数据保留设限](#item-tech-news-5) ⭐️ 7.0/10
 
 **国内外重要新闻**
-1. [特朗普称对古巴的耐心「不是无限的」，联合国秘书长谴责美方打击](#item-world-news-1) ⭐️ 7.0/10
-2. [白宫发布进一步强化铜进口调整措施的公告](#item-world-news-2) ⭐️ 7.0/10
-3. [纽约联邦法官暂停 Kalshi、Coinbase 与 Bitnomial 的个股永续期货审批，诉讼期间不得交易](#item-world-news-3) ⭐️ 6.0/10
-4. [Snap 同意与 38 州总检察长和解，支付最高 5 亿美元](#item-world-news-4) ⭐️ 6.0/10
-5. [Woolworths 称网络攻击造成 6.47 亿美元损失](#item-world-news-5) ⭐️ 6.0/10
-6. [谷歌称圣诞假期黑客攻击窃取 AI 代码](#item-world-news-6) ⭐️ 6.0/10
-7. [白宫发布公告，调整《非洲增长与机会法案》相关条款](#item-world-news-7) ⭐️ 6.0/10
+1. [特朗普签署法案，禁止中国汽车进入美国市场](#item-world-news-1) ⭐️ 8.0/10
+2. [美联储会议纪要：官员预计继续加息，部分对更大幅度行动持开放态度](#item-world-news-2) ⭐️ 7.0/10
+3. [特朗普称对古巴政府耐心有限，联合国秘书长谴责美国打击](#item-world-news-3) ⭐️ 7.0/10
+4. [白宫发布公告，进一步强化美国铜进口调整措施](#item-world-news-4) ⭐️ 7.0/10
+5. [五角大楼：中国演练在台海冲突中阻止美军介入](#item-world-news-5) ⭐️ 6.0/10
+6. [美国法官暂缓 Kalshi 等三家平台的个股永续期货批准](#item-world-news-6) ⭐️ 6.0/10
+7. [Snap 与 38 州总检察长达成最高 5 亿美元和解](#item-world-news-7) ⭐️ 6.0/10
 
 **GitHub AI 开源热榜**
-1. [Cursor 在 GitHub 发布插件规范与官方插件仓库](#item-github-ai-1) ⭐️ 8.0/10
-2. [OpenBMB 的 VoxCPM 登上 GitHub 日榜：多语言语音合成与声音克隆项目](#item-github-ai-2) ⭐️ 8.0/10
-3. [RAGFlow：面向 Agent 的 RAG 引擎，GitHub 星数达 97,285](#item-github-ai-3) ⭐️ 8.0/10
-4. [MinerU：把复杂文档转换为 LLM 可用的 Markdown/JSON](#item-github-ai-4) ⭐️ 8.0/10
-5. [NVIDIA 开源计算机使用代理项目 NOCA：Python 编写，本周新增 4,788 star](#item-github-ai-5) ⭐️ 8.0/10
-6. [Firecrawl 登 GitHub 日榜：TypeScript 项目累计 22.6 万 star](#item-github-ai-6) ⭐️ 7.0/10
-7. [kalil0321/reverse-api-engineer：将网站逆向为带类型 API 客户端的 Python 项目](#item-github-ai-7) ⭐️ 7.0/10
+1. [Shannon：面向 Web 应用与 API 的 AI 渗透测试工具](#item-github-ai-1) ⭐️ 8.0/10
+2. [MinerU 把复杂文档转为大模型可用的 Markdown/JSON](#item-github-ai-2) ⭐️ 8.0/10
+3. [Firecrawl 项目当日新增 515 颗星，总星数 226,870](#item-github-ai-3) ⭐️ 8.0/10
+4. [字节跳动开源长时任务智能体框架 deer-flow](#item-github-ai-4) ⭐️ 8.0/10
+5. [MiniCPM-o 登上 GitHub 每日热门榜](#item-github-ai-5) ⭐️ 8.0/10
+6. [kalil0321/reverse-api-engineer：将网站逆向为带类型定义的 API 客户端](#item-github-ai-6) ⭐️ 7.0/10
+7. [GitHub 周榜项目 ui-ux-pro-max-skill：为 AI 智能体补充 UI/UX 设计规则](#item-github-ai-7) ⭐️ 7.0/10
 
 **财经新闻**
-1. [美联储纪要：官员预计仍需进一步加息，部分人愿考虑更大幅度](#item-finance-news-1) ⭐️ 6.0/10
-2. [斯里兰卡向亿航颁发航空运营人证书，系其中国境外首张](#item-finance-news-2) ⭐️ 5.0/10
-3. [预测市场交易者对 2027 年加息幅度看法分歧](#item-finance-news-3) ⭐️ 3.0/10
+1. [美联储纪要：官员预计还将加息，部分人愿考虑更大幅度](#item-finance-news-1) ⭐️ 6.0/10
+2. [斯里兰卡向亿航颁发空中出租车运营合格证，系中国以外首张](#item-finance-news-2) ⭐️ 5.0/10
+3. [预测市场交易员对明年加息幅度看法分歧](#item-finance-news-3) ⭐️ 3.0/10
+
+**科技博客**
+1. [城市污水采样方案的可辨识性与自适应设计](#item-tech-blog-1) ⭐️ 8.0/10
+2. [混合 eTFCE-GRF 加速 pTFCE 并诊断 GRF 校准失效](#item-tech-blog-2) ⭐️ 8.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [NIST 加密算法迁移项目列出后量子时间表](https://csrc.nist.gov/projects/crypto-transitions) ⭐️ 8.0/10
+### [NIST 公布加密算法分级弃用与后量子迁移时间表](https://csrc.nist.gov/projects/crypto-transitions) ⭐️ 8.0/10
 
-NIST 的加密算法迁移项目页面梳理了从 RSA 和椭圆曲线密码向后量子算法迁移的时间表，主要面向需要规划密钥、证书和协议升级的软件与安全团队。这是标准项目的指导性页面，而不是新算法或产品的发布；现有材料没有给出完整实施条件，讨论中引用的具体弃用日期仍需对照 NIST 原文确认。
+据 The Decoder 报道，包括 NSA、CISA 和 NIST 在内的五家美国机构列出了企业向后量子密码迁移时应优先替换的算法，除 DSA 等脆弱算法外，还要求尽快淘汰 P-256 和 Ed25519。评论者引述的 NSA 公告将其分为两级：第一级是 DSA、已弃用的 Diffie-Hellman 组（IKE 22–24）和椭圆曲线配对密码学，第二级是低于 384 位的素域曲线（P-256、Ed25519 等）；过渡期认可 NIST 仍批准的 RSA-2048+、安全素数 Diffie-Hellman-2048+ 等算法。NIST 的 Cryptographic Algorithm Transitions 页面给出分级弃用和后量子迁移时间表，评论提到 2028 年 12 月 31 日后 RSA 与 P-384 及以上曲线的椭圆曲线密码将被弃用；报道还称 Anthropic 和 OpenAI 的数学研究促成了警告，但具体漏洞未披露。
 
 hackernews · jacobedawson · 12月30日 22:47 · [社区讨论](https://news.ycombinator.com/item?id=51125724)
 
-**「背景」** 后量子密码的目标是抵御未来量子计算机对现有公钥体系的破解；RSA 与椭圆曲线密码目前广泛用于 TLS、SSH、证书和代码签名等场景。迁移项目把重点放在现有部署的退出时间表，而不仅是讨论替代算法本身。
+**「背景」** RSA、ECC、DSA 和 Diffie-Hellman 等公钥算法长期用于 TLS、SSH、代码签名和数字证书等场景，而后量子迁移的目标是逐步用能抵御量子计算攻击的算法替换它们。NIST 的过渡页面按风险和迁移紧迫性对算法分级，并同时给出旧算法弃用节点和后量子算法迁移节点，因此不同算法的替换先后并不相同。
 
-**「影响」** 对仍依赖 RSA 和椭圆曲线的组织，这意味着需要提前盘点 TLS、SSH、证书与签名系统中的算法依赖，并评估后量子或混合方案以及旧客户端兼容性；迁移还会牵涉配置、协议支持和生态支持，而不只是替换某个库。
+**「影响」** 使用 P-256、Ed25519 签发 SSH 密钥、TLS 证书或 JWT 签名的组织，需要把这些算法纳入迁移盘点；升级到 P-384 等更大曲线只能作为过渡，因为页面同样为这些曲线设定了弃用节点，最终仍需迁移到 NIST 批准的后量子算法。尚在使用 DSA 或已弃用 Diffie-Hellman 组的系统应优先处理，因为这些算法被列在最紧急的替换层级。
 
-**「社区讨论」** 有评论者认为该页面提供的新信息有限，并质疑把关键弃用节点定在 2028 年底对于快速演变的威胁来说太慢；也有人推测 NIST 可能在 1 月中旬给出更具体安排，并建议定期检查页面底部链接的 JSON 以跟踪变化。另有非密码专业读者询问当前 SSH 密钥和 JWT 应使用什么算法，显示高层时间表尚未回答具体工程选择。
+**「社区讨论」** 评论者认为，这份材料与上月相比新增信息有限，真正显著的变化是给出了最终完全转向后量子算法的较激进时间表，而非只要求换用更大的曲线；也有人质疑把 P-384 等曲线的弃用期限定在 2028 年底过于宽松。另有用户指出页面底部的 JSON 链接可作为定期检查变更的便捷入口，并向社区询问当前 SSH 密钥和 JWT 应如何选型。
 
-**标签**: `#post-quantum cryptography`, `#NIST`, `#cryptography standards`, `#security migration`
+**标签**: `#cryptography`, `#post-quantum cryptography`, `#NIST standards`, `#security engineering`, `#migration timelines`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [40C3：终端转义序列可识别模拟器指纹](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) ⭐️ 8.0/10
+### [Ladybird 浏览器引擎现已提供 Windows 版本](https://ladybird.org/posts/windows-alpha/) ⭐️ 8.0/10
 
-在 40C3 大会上，一场演讲展示了终端模拟器如何因对精心构造的转义序列作出不同响应而泄露可识别信息，涉及软件类型乃至字体等配置。该工作属于隐私与安全研究演示，而非已发布的产品或补丁；它说明只要让终端处理几 KB 的查询类转义序列，就可能观察到足以区分实现的特征。评论中提到的演示包括 kitty 文件系统信息泄露和客户端泄露，但现有材料未给出通用防护方案或独立复现结果。
+Ladybird 浏览器引擎现已提供 Windows 版本，Windows 用户可以直接运行这一从零实现的独立引擎。由于它不基于 Chromium 或 Gecko，此次发布让 Windows 上多了一个可试用的非 Chromium 引擎。现有性能与内存数据主要来自社区成员的零散试用，而非严格的独立基准测试。
 
-hackernews · ryan-c · 12月30日 13:37 · [社区讨论](https://news.ycombinator.com/item?id=51118740)
+hackernews · frabjoused · 12月30日 16:50 · [社区讨论](https://news.ycombinator.com/item?id=51120999)
 
-**「背景」** 终端模拟器需要响应光标位置报告等查询类控制序列，而不同软件在字符宽度、应答时延等行为上的差异会成为识别特征。评论区提到的 ttyscan 与 cpr-latency 项目正是沿这一思路，用 Unicode 宽度测量和自动应答延迟来识别不主动上报身份的终端。
+**「背景」** Ladybird 不基于 Chromium 或 Gecko，而是自行实现渲染、脚本执行和图形输出等浏览器核心。对于这类从零开发的引擎，支持新操作系统通常需要补齐平台后端并验证 Web 兼容性，因此 Windows 版本通常涉及移植工作，而不只是重新打包。
 
-**「影响」** 只要终端会响应查询类序列，处理不受信任的远程输出时就可能暴露指纹，而演讲材料未给出已部署的防护方案。评论者因此主张，应用不应依赖可能失准的自动终端能力探测，而应让用户确认 colours 或所需能力，以减少不必要的隐私泄露。
+**「影响」** 对希望嵌入非 Chromium 引擎的开发者，Windows 版本使 Ladybird 成为新的候选；但现有嵌入讨论没有提供 Windows 上的 API 支持或性能数据，实际采用前仍需自行验证兼容性和资源占用。
 
-**「社区讨论」** jquast 指出，除转义序列外，基于 Unicode 字符宽度测量和光标位置报告（CPR）自动应答延迟的方法也能识别终端；icecheese 则报告了一个正向用例：Durdraw 若知道用户所用字体，就能更准确地导出 PNG/GIF。nuc1e0n 认为自动探测 256 色或 24 位 ANSI 支持既不可靠又侵犯隐私，主张改为询问用户；piekvorst 称其使用 9term/Acme、几乎不运行传统终端模拟器，因而自认不受影响。
+**「社区讨论」** 评论区对 Ladybird 的独立实现和嵌入潜力多持积极态度：Rezo 认为其性能、运行时体积、API 与许可证适合嵌入，可能催生 Electron/Tauri 类方案；gregsadetsky 报告在 macOS 上部分 Canvas 密集站点略慢于 Chrome，某 WASM 乐器延迟多约 50–100 毫秒，并称已有可用的 uBlock Origin。spapas82 分享了内存占用（首次启动 112MB、打开 Google 204MB、播放 YouTube 视频 570MB、打开五六个重站点约 1.5GB，关闭重站点仅保留 HN 后降至 180MB），botanical 则认为新增浏览器会进一步分散非 Chromium 市场，明确表示不愿离开 Firefox。
 
-**标签**: `#terminal emulators`, `#fingerprinting`, `#privacy`, `#security research`, `#escape sequences`
+**标签**: `#browser engines`, `#Ladybird`, `#open source`, `#cross-platform`, `#web standards`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Alphabet 称 Gemini 代码失窃“重大”，未说明权重是否被窃](https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/) ⭐️ 8.0/10
+### [GitHub 仓库指控 Claude 遥测向 Sift Science 发送会话标题](https://github.com/DavidBellamy/claude-sift-beacon-evidence) ⭐️ 7.0/10
 
-谷歌表示，攻击者利用涉及一名员工凭证的漏洞，于 2026 年 12 月 24 日至 25 日闯入一个测试环境，窃取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。公司称未发现攻击者访问用户数据的迹象，Alphabet 则将此次代码失窃定性为“重大”事件。不过，谷歌没有说明模型权重是否一同被窃，并呼吁业界合作抵御此类攻击。
+一个 GitHub 证据仓库及随后的 Hacker News 讨论指控，Claude 在 macOS 上安装的客户端会通过以 anthropic.com 结尾的域名（s-cdn.anthropic.com）将遥测数据发送给第三方欺诈检测服务 Sift Science，内容包括账户 ID、Mac 的详细硬件指纹、具体聊天 URL，以及描述个人健康查询等内容的私密会话标题。该说法来自研究者对其 Mac 本地缓存中数百次后台请求记录的自行取证，并由 HN 用户转述其社交媒体贴文；所给材料中没有 Anthropic 的回应或独立核实。讨论中还提出了卸载 Claude 是否足以移除相关组件、是否需要重装系统等疑问。
 
-rss · The Decoder · 12月30日 10:08
+hackernews · jacquesm · 12月31日 08:50 · [社区讨论](https://news.ycombinator.com/item?id=51130170)
 
-**「背景」** 源代码是训练和运行模型所用的程序，模型权重则是训练后决定模型行为的参数，二者泄露的后果并不相同。此次披露未回答权重是否失窃，因而外界尚无法判断事件影响是否仅限代码层面。
+**「背景」** Sift Science 是一家第三方欺诈与风控评分服务商；按指控者的描述，相关遥测并非发往显而易见的第三方地址，而是被放在一个 anthropic.com 子域名之下。这类上报由客户端在后台自动发起，该研究者称他是在已经停止使用 Claude 之后，通过检查本机缓存才注意到这些请求。
 
-**「影响」** 谷歌称未发现用户数据被访问，目前公开信息未显示终端用户数据受到影响；但对使用或评估 Gemini 4 相关技术的开发者和企业而言，权重是否失窃仍未确认，需关注后续披露。
+**「影响」** 如果该指控成立，用户只在会话标题中写下的敏感信息（例如健康查询）会连同账户 ID 和硬件指纹一起流向第三方风控厂商；按指控者的说法，由于请求域名属于 anthropic.com，基于域名的拦截规则难以把这类上报单独区分出来。在意该风险的用户需要自行检查本机缓存或网络记录来确认，而不能只依赖域名黑名单。
 
-**标签**: `#AI security`, `#Google Gemini`, `#data breach`, `#model weights`, `#cybersecurity`
+**「社区讨论」** 评论中，r\_lee 质疑为何会有人为明文上传私密会话标题辩护，并好奇 Claude Code 二进制文件里还包含什么；invaliduser 与 personjerry 分别追问卸载是否足够、这类做法如何在 Anthropic 内部获得批准。febusravenga 则以其他公司的经验称，产品团队常被反复提醒不要把标题、名称、标签等数据放进指标，但仍倾向于全部记录——这些均为个人观点与经验，而非既成事实。
+
+**标签**: `#AI privacy`, `#telemetry`, `#Claude`, `#security research`, `#data privacy`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [《How LLMs work》的直观可视化解读](https://www.jonathanlhuang.com/llms/) ⭐️ 7.0/10
+### [字节跳动推出 SeedWorld 可编程 4D 世界模型](https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/) ⭐️ 7.0/10
 
-一篇题为《How LLMs work, an intuitive and visual guide》的图解文章以直观、可视化的方式解释大语言模型的工作机制，面向希望建立基础理解的读者。社区反馈肯定其清晰度，同时指出文章在推理、工具调用和更完整的技术深度上仍有缺口。
+字节跳动发布 SeedWorld 1.0 Preview，一个可编程世界模型，可生成带物理、长期记忆和声音的交互式 4D 世界。用户可通过鼠标、键盘或语音命令控制镜头、物体和事件。开发团队称，早期实验显示在 SeedWorld 中训练能让真实机器人更常完成任务。该预览版目前仅向受邀的部分企业合作伙伴开放，详细技术指标和公开基准有限。
 
-hackernews · jonathanhuang · 12月30日 16:38 · [社区讨论](https://news.ycombinator.com/item?id=51120884)
+rss · The Decoder · 12月30日 14:46
 
-**「背景」** 大语言模型的入门解释通常从逐 token 预测入手，但要说明模型如何完成多步计算、推理和工具调用，需要把文本生成机制与更高层行为连接起来。
+**「背景」** 世界模型通过学习环境动态来生成可交互或可预测的虚拟场景，常被用于智能体与机器人训练。SeedWorld 的定位是把这类模型做成“可编程”环境，让用户直接操控镜头、物体和事件，而不只是被动观看生成视频。
 
-**「社区讨论」** 评论者称赞该指南制作精美、表达清楚，也有人认为其解释范围有限、技术深度不足，并建议把推理模型和工具调用作为后续补充。一位评论者质疑“在提示末尾重复指令可提升准确性”在推理模型时代是否仍成立，认为推理 token 可起到类似作用；另一位则以计算生成 456 ml 二氧化碳所需小苏打和醋为例，指出多步定量问题仍未得到直观解释。
+**「影响」** 有意试用的团队目前只能等待邀请，无法直接获取；即便获准，机器人训练收益仍属开发团队自述的早期实验结论，需独立复现才能判断能否用于实际训练流程。
 
-**标签**: `#large language models`, `#technical explainer`, `#visualization`, `#machine learning education`, `#prompting`
+**标签**: `#world models`, `#ByteDance`, `#4D generation`, `#robotics`, `#AI research`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Ladybird 发布 Windows alpha 构建](https://ladybird.org/posts/windows-alpha/) ⭐️ 7.0/10
+### [Anthropic 对 Claude Opus 5.6 的零数据保留设限](https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/) ⭐️ 7.0/10
 
-Ladybird 已发布 Windows alpha 构建，将其独立开源浏览器引擎扩展到另一个主要桌面平台。该版本仍处于 alpha 阶段；现有材料没有给出具体版本号、系统要求或功能限制。
+Anthropic 现在默认将 Claude Opus 5.6 的提示和响应保留 30 天，即使企业客户签有零数据保留（ZDR）协议也不例外。该公司称需要这些数据来防范有针对性的越狱、国家支持的间谍活动以及数据勒索。报道未说明该政策的适用范围、是否存在例外或具体生效时间。
 
-hackernews · frabjoused · 12月30日 16:50 · [社区讨论](https://news.ycombinator.com/item?id=51120999)
+rss · The Decoder · 12月30日 11:21
 
-**「背景」** Ladybird 是一个独立于 Chromium 的开源浏览器引擎，已有社区用户此前在 macOS 上试用其构建。
+**「背景」** 零数据保留通常指服务商在请求处理完成后不保存客户的提示与响应，是企业客户满足隐私和合规要求的常见安排。此次报道显示，该安排对 Claude Opus 5.6 不再意味着输入输出完全不被保存。
 
-**「影响」** 对希望嵌入非 Chromium 渲染引擎或测试替代浏览器的开发者，Windows alpha 提供了一个新的试用平台；但 alpha 状态意味着尚不适合作为稳定生产依赖，社区报告也只是试用体验，而非官方兼容性保证。
+**「影响」** 受隐私或合规要求约束的企业不能再把现有 ZDR 协议视为 Claude Opus 5.6 输入输出完全不落盘的保证，使用前需要评估相关数据的敏感性及其合规影响。由于报道未给出例外、适用范围和生效时间，企业尚无法据此判断具体义务。
 
-**「社区讨论」** 评论中的用户报告了混合体验：有人称在重度 canvas 和 WASM 场景下比 Chrome 略慢、延迟多出约 50–100 毫秒，也有人测得空载约 112MB、播放 YouTube 视频约 570MB、多个重型网站约 1.5GB 内存，并在关闭页面后迅速回落。另有用户认为它适合嵌入、称可使用 uBlock Origin 的 Firefox 签名 XPI，且启动时未立即发出外联请求；这些均为个人测试和观点，不构成统一结论。
-
-**标签**: `#browsers`, `#open-source`, `#web-engines`, `#windows`
-
----
-
-<a id="item-tech-news-6"></a>
-### [Terminal Graphics Kit：终端内嵌图形渲染框架](https://www.tgk.dev/) ⭐️ 7.0/10
-
-Terminal Graphics Kit（TGK）是一个面向终端和终端编码代理工作流的框架，可在文本界面中内联渲染全动态图形、网页内容和混合式终端/UI 控件。作者 Rezo 在讨论中表示，目前已有两条渲染管线：Ladybird 用于进程外渲染各类网页内容、WebGL/WebGPU、图像和视频；wgpu 用于构建高效的混合终端/UI 应用，可把图形控件与终端文本混合，甚至渲染到终端文字下方。作者称两条管线“今天已实现”，但现有材料没有说明支持哪些终端、平台或获取方式。
-
-hackernews · Rezo · 12月30日 19:51 · [社区讨论](https://news.ycombinator.com/item?id=51123381)
-
-**「背景」** 在终端中内联显示图形，意味着要让非文本内容与字符网格共存，并为交互式控件提供独立的渲染与合成路径。TGK 将这一需求拆成两条管线：一条负责完整网页和媒体内容的外置渲染，另一条负责把图形控件直接合成进终端布局。
-
-**「影响」** 对需要在终端工作流中嵌入图形预览或混合 UI 的开发者，两条已实现管线减少了自行搭建渲染栈的工作；若要用于编码代理的具体预览，评论者建议由代理按需生成 TGK 适配器，这意味着集成仍取决于具体场景。
-
-**「社区讨论」** 评论区的核心分歧是“终端里做图形是否值得”：matt3210 认为普通 GUI（可通过 SSH 端口转发）已经足够，mixdup 也质疑何时不如直接构建 GUI 应用。相反，timeforcomputer 认为编码代理集成是亮点，并提到 Pixel 库有类似目标；drewbeck 则称自己起初存疑，但觉得终端与 GUI 相互靠近的探索很有意思。
-
-**标签**: `#terminal-graphics`, `#rendering`, `#wgpu`, `#coding-agents`, `#open-source`
-
----
-
-<a id="item-tech-news-7"></a>
-### [USB-C 的隐性兼容问题与诊断工具](https://chuck.is/usb-c/) ⭐️ 7.0/10
-
-这篇题为《Down the USB-C rabbit hole》的博客文章探讨 USB-C 线缆与电源传输中的隐性兼容问题，并介绍用于识别线缆能力的诊断工具。文章属于技术解析，而非新标准或产品发布，重点在于说明接口外形统一后，线缆和充电能力仍可能不一致。对于希望减少线缆种类、统一使用 USB-C 的读者，这类信息有助于判断问题出在线缆、端口还是设备。
-
-hackernews · speckx · 12月30日 17:21 · [社区讨论](https://news.ycombinator.com/item?id=51121362)
-
-**「背景」** USB-C 接口可承载供电、数据和视频等多种功能，但线缆内部并不一定具备全部能力；供电协商还依赖设备、线缆与充电器之间的识别机制。评论中提到的 USB Power Delivery（PD）合规问题，就与廉价设备上的电阻配置有关。
-
-**「影响」** 对于想用一套 USB-C 线缆和充电器覆盖多台设备的用户，遇到不兼容的廉价设备时，可能需要准备 USB-A 转 USB-C 线来绕开 PD 充电器，并用诊断工具确认线缆的实际能力。
-
-**「社区讨论」** 有评论者认为，USB-C 只是把明显的物理不兼容转成了更难定位的静默失败，线缆复杂度并未真正消除；也有评论者认为，经过挑选后可以真正统一到 USB-C，体验很省心。另有评论报告，不少廉价 USB-C 设备无法从符合 PD 规范的充电器取电，问题与两个电阻有关，实际绕行方案是使用 USB-A 转 USB-C 线；还有评论分享了 macOS 的 whatcable 和 Linux 的 usbeehive 等线缆诊断工具。
-
-**标签**: `#USB-C`, `#hardware`, `#power delivery`, `#cables`, `#diagnostic tools`
+**标签**: `#Anthropic`, `#AI privacy`, `#zero data retention`, `#enterprise AI`, `#data governance`
 
 ---
 
 ## 国内外重要新闻
 
 <a id="item-world-news-1"></a>
-### [特朗普称对古巴的耐心「不是无限的」，联合国秘书长谴责美方打击](https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html) ⭐️ 7.0/10
+### [特朗普签署法案，禁止中国汽车进入美国市场](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
 
-特朗普 12 月 30 日表示，美国希望看到一个「自由的古巴」，并称这「会实现」，耐心「不是无限的」。联合国秘书长古特雷斯则谴责美国对古巴的军事打击，称其违反国际法。
+美国总统特朗普签署立法，禁止中国汽车进入美国市场；BBC 称这是华盛顿数十年来在汽车行业采取的最大规模行动之一，背景是围绕国家安全和就业的担忧。
+
+rss · BBC Business · 12月31日 07:20
+
+**「背景」** 据 BBC 等媒体报道，该法案将禁止中国汽车在美国销售至少到 2042 年，并把对中国重型卡车和客车的禁令延长至 2032 年。美国此前已对中国汽车征收高额关税，实际上已基本阻断中国汽车进口。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill">Trump signs bill banning Chinese car sales in US ... | The Guardian</a></li>
+<li><a href="https://www.bbc.com/news/articles/cr622xg3x9z9o">Trump signs legislation to ban Chinese cars from US market</a></li>
+<li><a href="https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260">Trump signs law banning Chinese cars from US until at least 2042...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#US-China trade`, `#automotive industry`, `#legislation`, `#national security`, `#trade restrictions`
+
+---
+
+<a id="item-world-news-2"></a>
+### [美联储会议纪要：官员预计继续加息，部分对更大幅度行动持开放态度](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html) ⭐️ 7.0/10
+
+美联储周三公布 12 月 8 日至 9 日会议纪要，显示官员预计未来将进一步加息，部分官员对更大幅度加息持开放态度。
+
+rss · CNBC World · 12月30日 19:43
+
+**「背景」** 市场关注这份纪要，以寻找未来利率路径的线索；纪要列出的市场预期显示，此前预计本次会议加息 25 个基点，并在 2027 年第一、二季度继续加息。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm">The Federal Reserve Board of Governors in Washington DC.</a></li>
+<li><a href="https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500">FOMC minutes set to reinforce hawkish Fed expectations</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Federal Reserve`, `#monetary policy`, `#interest rates`, `#global markets`
+
+---
+
+<a id="item-world-news-3"></a>
+### [特朗普称对古巴政府耐心有限，联合国秘书长谴责美国打击](https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html) ⭐️ 7.0/10
+
+美国总统特朗普表示，美国对古巴政府的耐心“并非无限”，并称“自由的古巴”将会实现；联合国秘书长则谴责美国对古巴的军事打击。
 
 rss · CNBC World · 12月30日 16:39
 
-**「背景」** 据联合国新闻，美军于周一凌晨对古巴发动军事打击，古特雷斯谴责这一行动并要求各方最大限度克制，避免误判；联合国安理会紧急会议上多国也对袭击表示谴责。
+**「背景」** 特朗普在佛罗里达州对“美洲盾牌”领导人发表讲话时作出上述表态，并称国务卿鲁比奥正与古巴官员保持接触。此前美国对古巴发动军事打击，联合国秘书长古特雷斯予以谴责，安理会举行紧急会议；美方在会上为打击辩护，称哈瓦那在囤积武器，古巴方面称其不构成威胁。
+
+**「影响」** 美国对古巴的军事打击在拉美引发分歧，一些右翼盟友与左翼批评者都表达担忧，显示西半球国家对特朗普政府强硬政策的态度进一步分化。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump">US isolated as UN security council members condemn attack on Cuba</a></li>
-<li><a href="https://news.un.org/en/story/2026/12/1169081">US military attack on Cuba violates international law says UN ...</a></li>
-<li><a href="https://press.un.org/en/2026/sc16560.doc.htm">United States Strike on Cuba Draws Sharp Condemnation in ...</a></li>
+<li><a href="https://press.un.org/en/2026/sgsm23424.doc.htm">Condemning United States Military Strikes on Cuba, Secretary ...</a></li>
+<li><a href="https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html">World Leaders Condemn U.S. Strike on Cuba but Show Little Will to...</a></li>
+<li><a href="https://www.usatoday.com/videos/news/politics/2026/12/30/trump-says-americas-patience-with-the-cuban-dictatorship-is-not-unlimited/93422988007/">Trump says US patience with Cuba is not unlimited Trump says Rubio is holding extremely good talks with Cuban ... Trump Says &#x27;Free Cuba&#x27; Is Coming After US Strikes ... - News18 Trump calls for ‘free Cuba’: ‘America’s patience with the ... Trump reiterates his warning to the Cuban dictatorship: &quot;The ... Trump warns US ‘may go all the way,’ vows Cuba ‘will be free’</a></li>
+<li><a href="https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/">Trump says Rubio is holding extremely good talks with Cuban ...</a></li>
+<li><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html">Strikes on Cuba Highlight Latin America ’s Split Over U . S . Policy...</a></li>
+<li><a href="https://www.politico.com/news/2026/12/28/us-cuba-strikes-polarize-western-hemisphere-01228704">US Cuba strikes further polarize Western Hemisphere - POLITICO</a></li>
 
 </ul>
 </details>
@@ -187,20 +204,19 @@ rss · CNBC World · 12月30日 16:39
 
 ---
 
-<a id="item-world-news-2"></a>
-### [白宫发布进一步强化铜进口调整措施的公告](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/) ⭐️ 7.0/10
+<a id="item-world-news-4"></a>
+### [白宫发布公告，进一步强化美国铜进口调整措施](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/) ⭐️ 7.0/10
 
-白宫总统行动页面于 12 月 31 日发布一份题为《进一步强化调整美国铜进口的措施》的公告。公告开篇援引 2025 年 7 月 30 日的第 10962 号公告，即依据 1962 年《贸易扩展法》第 232 条认定铜进口威胁美国国家安全后采取的措施，但页面所载正文不完整，新措施的具体内容、税率和生效时间尚未公开说明。
+白宫网站发布总统公告，题为「进一步强化调整美国铜进口所采取的行动」，并未公布措施的具体内容。公告正文在公开页面上不完整，因此税率、适用范围和生效时间都无法从页面核实。
 
 rss · 白宫总统行动 · 12月31日 02:39
 
-**「背景」** 美国此前的第 10962 号公告认定，美国严重依赖外国的半成品铜及含铜产品进口，全球市场失衡使国内相关投资越来越难以维持（tool-1-1、tool-1-2）。据媒体报道，此前已有对精炼铜征收 15%关税的安排（tool-1-3）。
+**「背景」** 该公告延续 2025 年 7 月 30 日的第 10962 号公告。美国政府依据 1962 年《贸易扩展法》第 232 条，认定铜进口的数量或情形威胁国家安全，并据此采取行动。当时文件称，美国在半成品铜、含铜产品上依赖国外供应，全球市场失衡使本土投资难以维持。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.whitehouse.gov/presidential-actions/2025/07/adjusting-imports-of-copper-into-the-united-states/">Adjusting Imports of Copper into the United States – The White...</a></li>
+<li><a href="https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/">Further Strengthening Actions Taken to Adjust Imports of Copper ...</a></li>
 <li><a href="https://www.presidency.ucsb.edu/documents/proclamation-10962-adjusting-imports-copper-into-the-united-states">Proclamation 10962 — Adjusting Imports of Copper Into the United ...</a></li>
-<li><a href="https://www.forexfactory.com/news/1448564-us-to-levy-15-tariff-on-refined-copper">US to levy 15% tariff on refined copper starting Jan.... | Forex Factory</a></li>
 
 </ul>
 </details>
@@ -209,34 +225,66 @@ rss · 白宫总统行动 · 12月31日 02:39
 
 ---
 
-<a id="item-world-news-3"></a>
-### [纽约联邦法官暂停 Kalshi、Coinbase 与 Bitnomial 的个股永续期货审批，诉讼期间不得交易](https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html) ⭐️ 6.0/10
+<a id="item-world-news-5"></a>
+### [五角大楼：中国演练在台海冲突中阻止美军介入](https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html) ⭐️ 6.0/10
 
-纽约一名联邦法官暂停了美国监管机构上月允许 Kalshi、Coinbase Derivatives 和 Bitnomial 提供个股永续期货的审批，诉讼审理期间这三家平台不能用该产品交易。报道称这一命令针对的是监管机构的批准，而非平台的其他业务。
+美国国防部表示，中国已演练如何在台海冲突中把美军排除在战场之外，同时扩大了打击、封锁或夺取台湾的选项。
+
+rss · CNBC World · 12月31日 05:39
+
+**「背景」** 这一判断出自五角大楼的年度中国军力评估报告。该报告称，中国去年加快了在台湾周边的军事行动节奏，并提升了以武力统一台湾的能力。美国法律规定，美国须向台湾提供自卫手段，美国也是台湾的主要武器供应方。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.the-independent.com/asia/china/china-military-taiwan-pentagon-report-b3110062.html">Stark Pentagon warning reveals China is actively training to ...</a></li>
+<li><a href="https://www.military.com/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan">Pentagon Says China Has Advanced Its Military Capabilities as ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Taiwan`, `#U.S.-China relations`, `#Pentagon`, `#military`, `#Indo-Pacific`
+
+---
+
+<a id="item-world-news-6"></a>
+### [美国法官暂缓 Kalshi 等三家平台的个股永续期货批准](https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html) ⭐️ 6.0/10
+
+纽约一名联邦法官暂缓了 Kalshi、Coinbase Derivatives 和 Bitnomial 的个股永续期货批准，直至相关法律挑战有结果。
 
 rss · CNBC World · 12月30日 13:25
 
-**「背景」** 永续期货是没有到期日、可无限期持有的期货合约，此前多用于加密资产；此次获批的产品以单只美股为标的，由美国商品期货交易委员会（CFTC）上月放行，随后被诉至法院。
+**「背景」** 个股永续期货挂钩单只股票，没有固定到期日。此前美国商品期货交易委员会（CFTC）已放行这三家平台的申请，随后一个由 Cboe 和 Citadel Securities 支持的团体提起诉讼，质疑 CFTC 批准这类产品的权限；有报道称，法官认为 CFTC 很可能越权。
+
+**「影响」** 在诉讼期间，这三家平台的相关产品推进被冻结；此前 Kalshi 在获批当日即开始交易，之后成交量超过 3 亿美元。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html">Judge temporarily halts stock perpetuals, finding Trump&#x27;s CFTC likely...</a></li>
+<li><a href="https://crypto.ftmq.com/story/judge-allows-stock-perpetual-futures-trading-while-challenging-cftc-authority-811041">Judge allows stock perpetual futures trading while challenging ...</a></li>
+<li><a href="https://crypto-economy.com/judge-freezes-stock-perpetuals-on-kalshi-coinbase-and-bitnomial/">Judge Freezes Stock Perpetuals on Kalshi , Coinbase and Bitnomial</a></li>
+<li><a href="https://www.linkedin.com/pulse/cftc-clears-single-stock-perpetual-futures-us-traders-fiodar-yuzhyk-6ulpf">CFTC Clears Single - Stock Perpetual Futures for U.S. Traders</a></li>
+
+</ul>
+</details>
 
 **标签**: `#加密衍生品`, `#美国监管`, `#法院裁决`, `#Kalshi`, `#Coinbase`
 
 ---
 
-<a id="item-world-news-4"></a>
-### [Snap 同意与 38 州总检察长和解，支付最高 5 亿美元](https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html) ⭐️ 6.0/10
+<a id="item-world-news-7"></a>
+### [Snap 与 38 州总检察长达成最高 5 亿美元和解](https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html) ⭐️ 6.0/10
 
-Snap 同意向由 38 位美国州总检察长组成的联盟支付最高 5 亿美元，了结有关未成年人使用其社交平台的案件。这一和解发生在 Meta 达成同类里程碑式协议四个月之后。
+Snap 同意向由 38 个州总检察长组成的联盟支付最高 5 亿美元，以和解有关儿童使用其社交媒体平台的案件。
 
 rss · CNBC World · 12月30日 22:21
 
-**「背景」** 州总检察长是各州最高执法官员。据 Variety 报道，各州指控 Snap 以成瘾性功能违反联邦儿童隐私法和州消费者保护法；四个月前，Meta 已就同类指控与各州达成约 171 亿美元的和解。按和解安排，协议将于 2 月生效，Snap 预计先支付 3.5 亿美元，若有更多州或属地加入，总额可能升至 5 亿美元。
+**「背景」** 州总检察长此前指控 Snap 的成瘾性设计违反联邦儿童隐私法和州消费者保护法；今年 8 月，Meta 已就未成年人使用 Facebook 和 Instagram 的类似指控与 47 个州、哥伦比亚特区及美国领地达成最高约 171 亿美元的和解。Snap 的协议将于 2 月生效，若有更多州或领地加入，总额可能升至 5 亿美元。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html">Snap to pay up to $ 500 million in settlement child social media use</a></li>
 <li><a href="https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/">Snap to Pay up to $ 500 Million to Settle State Attorneys General ...</a></li>
-<li><a href="https://www.nytimes.com/2026/08/29/technology/meta-states-settlement.html">How Meta ’s $17.1 Billion Social Media Settlement Came Together</a></li>
-<li><a href="https://www.bbc.com/news/articles/cwm22x8rrjvgo">Snapchat owner agrees to pay up to $500m in US child safety...</a></li>
+<li><a href="https://www.nytimes.com/2026/08/26/technology/meta-settlement-social-media-addiction-lawsuit.html">Meta to Pay Up to $17.1 Billion in Landmark Settlement Over ...</a></li>
 
 </ul>
 </details>
@@ -245,187 +293,113 @@ rss · CNBC World · 12月30日 22:21
 
 ---
 
-<a id="item-world-news-5"></a>
-### [Woolworths 称网络攻击造成 6.47 亿美元损失](https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
-
-澳大利亚超市巨头 Woolworths 表示，本月的一次网络攻击迫使其关闭网站，造成 6.47 亿美元损失。该公司称，黑客此前已侵入其系统。
-
-rss · BBC Business · 12月31日 01:52
-
-**「背景」** 据媒体报道，Woolworths 在几天内两次遭到黑客入侵，随后关闭了澳大利亚和新西兰的线上购物服务；公司给出的当月损失为 10 亿澳元，约合 6.47 亿美元、5.09 亿英镑。
-
-**「影响」** 有报道称，黑客访问了一个数据库，其中包含约 1400 万名澳大利亚客户的姓名、出生日期和联系方式；其线上业务中断还波及供应链，造成生鲜货架缺货，有关部门呼吁民众不要恐慌性抢购。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_Australian_cyberattacks">2026 Australian cyberattacks - Wikipedia</a></li>
-<li><a href="https://www.bbc.com/news/articles/cm933gg8dwl2o">Woolworths : Australian supermarket giant announces A$1bn losses...</a></li>
-<li><a href="https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack">Australia Post reveals 5m customers affected by cyber - attack while...</a></li>
-<li><a href="https://www.yahoo.com/news/world/articles/australias-woolworths-warns-more-gaps-054734587.html">Australia warns against panic buying after supermarket hack</a></li>
-<li><a href="https://mapmytimes.com/articles/australia-blames-offshore-criminal-syndicates-cyberattacks-woolworths-2026">Australia Blames Criminal Gangs for Woolworths Cyberattacks</a></li>
-
-</ul>
-</details>
-
-**标签**: `#cybersecurity`, `#retail`, `#Australia`, `#corporate impact`, `#Woolworths`
-
----
-
-<a id="item-world-news-6"></a>
-### [谷歌称圣诞假期黑客攻击窃取 AI 代码](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
-
-谷歌表示，圣诞假期发生的一起与 Gemini 模型相关的黑客攻击导致其先进 AI 代码被盗，母公司 Alphabet 已向美国证券交易委员会提交披露文件。
-
-rss · BBC Business · 12月30日 10:47
-
-**「背景」** 据媒体报道，被盗代码涉及两个 Gemini 模型，美国联邦调查局（FBI）已介入调查；安全公司 Semgrep 联合创始人兼首席执行官称，这是公开已知的首例从领先 AI 公司窃取代码的事件。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html">Google says hacker stole code from 2 Gemini AI models</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas">Cyber-attackers steal code linked to Google ’s Gemini AI models</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Cybersecurity`, `#Artificial Intelligence`, `#Google`, `#Intellectual Property`
-
----
-
-<a id="item-world-news-7"></a>
-### [白宫发布公告，调整《非洲增长与机会法案》相关条款](https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/) ⭐️ 6.0/10
-
-白宫于 12 月 31 日发布总统公告，依据《2027 年持续拨款与延期法案》（第 119-103 号公法）对《1974 年贸易法》第 506B 条和《非洲增长与机会法案》第 112\(g\)条作出相应调整。已公开的公告正文只载有引述上述两项修法条款的第一段，未列出具体受惠国、措施细节或生效时间。
-
-rss · 白宫总统行动 · 12月31日 03:16
-
-**「背景」** 《非洲增长与机会法案》（AGOA）自 2000 年起对符合条件的撒哈拉以南非洲国家输美商品给予免税待遇。白宫同一页面的公告内容显示，该公告涉及把受惠国依《1974 年贸易法》第五编享有的免税待遇延续至 2028 年 12 月 31 日，依据是《2027 年持续拨款与延期法案》对相关条款的修订。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/">To Take Certain Actions Under the African Growth and ...</a></li>
-<li><a href="https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/">To Take Certain Actions Under the African Growth and Opportunity ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AGOA`, `#美国贸易政策`, `#非洲`, `#总统行动`, `#贸易优惠`
-
----
-
 ## GitHub AI 开源热榜
 
 <a id="item-github-ai-1"></a>
-### [Cursor 在 GitHub 发布插件规范与官方插件仓库](https://github.com/cursor/plugins) ⭐️ 8.0/10
+### [Shannon：面向 Web 应用与 API 的 AI 渗透测试工具](https://github.com/KeygraphHQ/shannon) ⭐️ 8.0/10
 
-cursor/plugins 是 Cursor 官方维护的仓库，按描述用于存放插件规范和官方插件，主要语言为 TypeScript。仓库总 star 为 32,998，当日新增 2,574，排在 GitHub 每日趋势榜前列。现有材料只包含描述与统计信息，没有列出具体插件、安装方式或文档完整度。
+Shannon 是 KeygraphHQ 用 TypeScript 编写的 AI 渗透测试工具，项目自述用于测试 Web 应用和 API：先分析源码定位攻击面，再尝试执行真实利用来验证漏洞。该项目以 55,740 的总 star 出现在 GitHub 每日趋势榜，当日新增 178 star。
 
-github · cursor · 12月31日 03:47
+github · KeygraphHQ · 12月31日 11:09
 
-**「背景」** 插件规范通常指一套约定，用来规定第三方如何把自己的能力接入某个工具；官方插件集合则是维护方自己按这套约定提供的实现。Cursor 是 AI 编程工具，把规范与官方插件放在同一仓库，说明该项目的定位偏向扩展接口。
+**「背景」** 它属于「AI Agent + 自动化安全测试」这一类工具；这类工具通常面向开发者或安全人员，用来在代码上线前检查漏洞。项目自述的侧重是把源码分析与实际利用验证结合起来，但除仓库描述外，所提供的材料没有文档完整度、维护活跃度或验证效果的独立证据。
 
-**标签**: `#AI 编程助手`, `#插件生态`, `#TypeScript`, `#官方项目`, `#GitHub 热榜`
+**标签**: `#AI Agent`, `#渗透测试`, `#Web安全`, `#TypeScript`, `#GitHub Trending`
 
 ---
 
 <a id="item-github-ai-2"></a>
-### [OpenBMB 的 VoxCPM 登上 GitHub 日榜：多语言语音合成与声音克隆项目](https://github.com/OpenBMB/VoxCPM) ⭐️ 8.0/10
+### [MinerU 把复杂文档转为大模型可用的 Markdown/JSON](https://github.com/opendatalab/MinerU) ⭐️ 8.0/10
 
-OpenBMB/VoxCPM 是一个用 Python 编写的开源语音合成项目，官方简介称其支持多语言语音生成、语音设计和声音克隆，并主打「Tokenizer-Free」，即不需要分词步骤的语音合成方式。仓库当前总 star 为 46,841，当日新增 495 star。除语言和 star 数外，材料未提供许可证、版本号或最近的提交情况，无法据此判断其发布状态与维护节奏。
+MinerU 是 opendatalab 用 Python 开发的开源工具，可将 PDF、Office 等复杂文档转成供大模型使用的 Markdown/JSON。其 GitHub 总 star 约 9 万，本周新增 3,770，并同时出现在 GitHub 周榜和日榜，日榜记录显示当日新增 403。
 
-github · OpenBMB · 12月31日 03:47
+github · opendatalab · 12月31日 11:09
 
-**「背景」** 文本转语音（TTS）是把文字合成为人声的技术，常见做法是先把文本切分成更小的单元再送入模型；「Tokenizer-Free」表示省去这一环，直接处理原始文本。该仓库属于这类开源语音合成工具，名称中的 VoxCPM2 为项目自述的版本命名，材料中没有对应的发布说明。
+**「背景」** 这类工具位于文档处理与大模型工作流之间，重点是把复杂版式转成模型易读的文本或结构化数据，供后续的 Agentic 流程使用。
 
-**「影响」** 对需要做多语言配音、自定义音色或声音克隆的开发者而言，这类不需要单独分词步骤的方案可以减少文本预处理环节的依赖，但实际效果仍需查看文档与可复现的样例。
-
-**标签**: `#开源TTS`, `#语音克隆`, `#多语言语音生成`, `#OpenBMB`, `#GitHub日榜`
+**标签**: `#开源项目`, `#文档解析`, `#LLM-ready`, `#Agentic Workflow`, `#GitHub Trending`
 
 ---
 
 <a id="item-github-ai-3"></a>
-### [RAGFlow：面向 Agent 的 RAG 引擎，GitHub 星数达 97,285](https://github.com/infiniflow/ragflow) ⭐️ 8.0/10
+### [Firecrawl 项目当日新增 515 颗星，总星数 226,870](https://github.com/firecrawl/firecrawl) ⭐️ 8.0/10
 
-RAGFlow 是 infiniflow 开源的 RAG（检索增强生成）引擎；项目将自身定位为面向 Agent 的数据库，用于在生成回答前检索外部资料，并将其作为模型的上下文。该仓库主要用 Go 编写，GitHub 总 star 为 97,285，当日新增 635，出现在 GitHub 日榜。
+Firecrawl 是一个 TypeScript 项目，其自述定位是面向 AI Agent 的知识基础设施，用来把 Agent 连接到网页以及名为 Alexandria 的库。截至 2026 年 12 月 31 日，该项目在 GitHub 上有 226,870 颗星，当日新增 515 颗。
 
-github · infiniflow · 12月31日 03:47
+github · firecrawl · 12月31日 11:09
 
-**「背景」** RAG 是让模型在回答前先检索相关材料、再基于这些材料生成回答的常见做法；RAGFlow 属于支撑这一流程的工程工具。
+**「背景」** 它属于 AI Agent 工具链中的网页数据接入类项目，这类项目面向能够调用工具完成任务的程序，通常用于向它们提供外部网页内容。本次材料只给出了项目简介和星数，没有列出具体功能、安装方式或近期发布信息。
 
-**标签**: `#RAG`, `#Agent`, `#开源AI`, `#知识库`, `#Go`
+**标签**: `#Agent 工具`, `#网页数据接入`, `#知识基础设施`, `#TypeScript`, `#日榜高热度`
 
 ---
 
 <a id="item-github-ai-4"></a>
-### [MinerU：把复杂文档转换为 LLM 可用的 Markdown/JSON](https://github.com/opendatalab/MinerU) ⭐️ 8.0/10
+### [字节跳动开源长时任务智能体框架 deer-flow](https://github.com/bytedance/deer-flow) ⭐️ 8.0/10
 
-MinerU 是 opendatalab 开源的 Python 文档解析工具，可把 PDF、Office 等复杂文档转成 Markdown 或 JSON，供大语言模型与 Agent 工作流使用。该项目当前累计约 89,884 个 star，本周新增 3,770 个。
+bytedance/deer-flow 是一个用 Python 编写的开源智能体运行框架，定位为可处理数分钟到数小时任务的长时程智能体框架；它结合沙箱、记忆、工具、技能、子代理和消息网关，用于研究、编码与创作等任务。该仓库当前记录的总 star 数为 87,996，当日新增 329 star。
 
-github · opendatalab · 12月31日 03:47
+github · bytedance · 12月31日 11:09
 
-**「背景」** 这类工具通常用于检索增强生成（RAG）等场景的文档预处理：原始 PDF 和 Office 文件保留复杂版式与表格，不能直接作为模型输入，需要先转换成结构化文本。
+**「背景」** 这类框架负责把模型、工具和运行环境组织起来，让智能体按步骤完成需要较长时间跨度的任务。deer-flow 将沙箱、记忆、工具、技能、子代理和消息网关列为组成部分，强调对多步骤任务的支持。
 
-**标签**: `#document-parsing`, `#PDF-to-Markdown`, `#LLM-data-preprocessing`, `#Agent-workflows`, `#open-source`
+**标签**: `#AI Agent`, `#长时任务`, `#开源框架`, `#Python`
 
 ---
 
 <a id="item-github-ai-5"></a>
-### [NVIDIA 开源计算机使用代理项目 NOCA：Python 编写，本周新增 4,788 star](https://github.com/NVIDIA/NOCA) ⭐️ 8.0/10
+### [MiniCPM-o 登上 GitHub 每日热门榜](https://github.com/OpenBMB/MiniCPM-o) ⭐️ 8.0/10
 
-NVIDIA 在 GitHub 开源了 NOCA（NVIDIA Open Computer Agent），这是一个计算机使用代理及配套命令行工具，用于在隔离的目标机器上执行桌面、浏览器和终端工作流。项目以 Python 编写，当前总 star 为 15,011，本周新增 4,788。
+OpenBMB 的开源项目 MiniCPM-o 用 Python 编写，仓库简介称其能看、能听、能说，并在过程中思考和行动，指向把多模态感知与推理、行动结合的能力。该项目在 GitHub 上有 27,835 个 star，当日新增 208 个。
 
-github · NVIDIA · 12月31日 03:47
+github · OpenBMB · 12月31日 11:09
 
-**「背景」** 计算机使用代理指由模型直接操作图形界面、浏览器和命令行来完成任务的软件；近年多家厂商推出类似能力，但操作真实机器往往会带来权限和环境影响方面的风险，NOCA 的描述把「在隔离目标机器上运行」列为设计前提。所给材料仅含仓库描述和 star 数据，未提供文档、安装方式或第三方使用证据。
+**「背景」** 它属于多模态模型项目，也就是把图像、语音等不同形式的信息放在同一套能力里处理。所给材料没有提供版本、文档或维护细节。
 
-**标签**: `#AI Agent`, `#Computer Use`, `#CLI`, `#NVIDIA`, `#Open Source`
+**标签**: `#多模态模型`, `#开源AI`, `#Agent`, `#GitHub趋势`, `#Python`
 
 ---
 
 <a id="item-github-ai-6"></a>
-### [Firecrawl 登 GitHub 日榜：TypeScript 项目累计 22.6 万 star](https://github.com/firecrawl/firecrawl) ⭐️ 7.0/10
+### [kalil0321/reverse-api-engineer：将网站逆向为带类型定义的 API 客户端](https://github.com/kalil0321/reverse-api-engineer) ⭐️ 7.0/10
 
-Firecrawl 是用 TypeScript 编写的开源项目，项目自述称它要把网页及其他信息来源接到 AI agent 上，让 agent 获得外部知识。在 GitHub 每日趋势榜上，它当日新增 515 star，累计 star 约 226,541。上述信息来自仓库的推广式描述和趋势榜元数据，材料没有给出发布版本、文档或维护情况。
+kalil0321/reverse-api-engineer 是 Python 项目，宣称可将任意网站逆向为带类型定义的 API 客户端，并接入 Claude Code、Codex、Cursor 和 OpenCode 等编程代理使用。据 GitHub 周榜元数据，本周新增约 7,506 星，总星数约 16,596；目前只有仓库描述和 star 数据，未见版本发布、安装方式或维护活跃度等可用于判断实际可用性的证据。
 
-github · firecrawl · 12月31日 03:47
+github · kalil0321 · 12月31日 11:09
 
-**「背景」** 这类抓取工具通常负责把网页转换成模型可读的文本或结构化数据，供 AI 应用检索和调用。Firecrawl 在项目描述中将其作用解释为给 agent 增加知识，并提到名为 Alexandria 的资料库，但材料没有提供该资料库的更多细节。
+**「背景」** 把网站还原为接口再生成客户端，原本常要手工抓包、读请求结构，再写带类型定义的封装，例如让代码在调用接口时获得字段提示和校验。
 
-**标签**: `#AI Agents`, `#Web Scraping`, `#Developer Tools`, `#TypeScript`, `#Open Source`
+**标签**: `#AI编程代理`, `#API客户端生成`, `#网页逆向工程`, `#GitHub周榜`
 
 ---
 
 <a id="item-github-ai-7"></a>
-### [kalil0321/reverse-api-engineer：将网站逆向为带类型 API 客户端的 Python 项目](https://github.com/kalil0321/reverse-api-engineer) ⭐️ 7.0/10
+### [GitHub 周榜项目 ui-ux-pro-max-skill：为 AI 智能体补充 UI/UX 设计规则](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐️ 7.0/10
 
-kalil0321/reverse-api-engineer 是一个 Python 项目，声称能把网站逆向为带类型定义的 API 客户端，并可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。该仓库目前约有 1.62 万 star，本周新增约 7,506，但现有材料只提供一句话简介，没有 README、安装方式或维护记录可供核对。
+nextlevelbuilder/ui-ux-pro-max-skill 是一个面向 AI 智能体的「技能」项目，宣称能提供跨多个平台的专业 UI/UX 设计能力。该项目以 Python 为主要语言，出现在 GitHub 周趋势榜上：榜单显示，它本周新增 8,594 个 star，总 star 数为 177,018。所给材料没有提供 README、安装方式、发布版本或许可证信息，因此目前仍无法核实该项目的具体实现与可用状态。
 
-github · kalil0321 · 12月31日 03:47
+github · nextlevelbuilder · 12月31日 11:09
 
-**「背景」** 它属于网页接口逆向与代码生成工具这一类，目标是让程序以类型化客户端的形式调用网站接口；目前公开材料未说明其具体实现方式，也未说明“任意网站”这一表述的实际适用范围。
+**「背景」** 所谓 AI 技能，指的是可被编程智能体加载的一段说明与规则集合，用来约束智能体在生成代码时如何做设计决策，这类项目通常配合 Claude Code、Cursor 等智能体工具使用。这个方向回应的是「AI 能写出前端代码，但排版、配色、间距等设计决策缺少章法」这一常见问题；不过，该项目具体包含哪些规则，以及它支持哪些平台，当前材料尚未说明。
 
-**标签**: `#AI编程代理`, `#API客户端生成`, `#网页逆向`, `#GitHub周榜`
+**标签**: `#AI Agent Skill`, `#UI/UX Design`, `#Design Tooling`, `#Python`, `#GitHub Trending`
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [美联储纪要：官员预计仍需进一步加息，部分人愿考虑更大幅度](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html) ⭐️ 6.0/10
+### [美联储纪要：官员预计还将加息，部分人愿考虑更大幅度](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html) ⭐️ 6.0/10
 
-美联储周三公布的 12 月 8 日至 9 日会议纪要显示，官员们预计未来仍需进一步加息，其中部分官员对更大幅度的加息持开放态度。
+美联储周三公布的 12 月 8 日至 9 日会议纪要显示，官员们预计未来还会进一步加息，其中一些人对更大幅度的加息持开放态度。
 
 rss · CNBC Markets · 12月30日 19:43
 
-**「背景」** 在 12 月 9 日的会议上，制定利率的联邦公开市场委员会以 12 比 0 的投票结果，将联邦基金利率目标区间上调 0.25 个百分点至 4%至 4.25%。
-
-**「影响」** 据媒体报道，市场已普遍预期美联储将在明年 1 月再次加息。政策利率进一步上行，意味着与政策利率挂钩的信用卡、汽车贷款等浮动利率借贷成本也会上升。
+**「背景」** 在那次会议上，美联储以 12 票赞成、0 票反对的结果，将联邦基金利率目标区间上调 0.25 个百分点至 4%至 4.25%。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve issues FOMC statement</a></li>
-<li><a href="https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html">Fed officials see more rate hikes ahead , with some open to bigger...</a></li>
-<li><a href="https://www.forexfactory.com/news/1448180-fed-minutes-preview-three-things-to-watch-as">Fed minutes preview: three things to watch as markets bet on...</a></li>
 
 </ul>
 </details>
@@ -435,17 +409,20 @@ rss · CNBC Markets · 12月30日 19:43
 ---
 
 <a id="item-finance-news-2"></a>
-### [斯里兰卡向亿航颁发航空运营人证书，系其中国境外首张](https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html) ⭐️ 5.0/10
+### [斯里兰卡向亿航颁发空中出租车运营合格证，系中国以外首张](https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html) ⭐️ 5.0/10
 
-中国亿航（EHang）周三获得斯里兰卡颁发的航空运营人证书，这是该公司首次在中国以外获得此类证书。
+中国空中出租车公司亿航（EHang）周三获得斯里兰卡颁发的运营合格证，这是该公司在中国以外取得的第一张此类证书。
 
 rss · CNBC Markets · 12月30日 23:13
 
-**「背景」** 此前，亿航在中国已有亿航通用航空和合翼航空两家持有运营合格证的公司，在广州和合肥开展日常内部试运行。
+**「背景」** 运营合格证是开展商业载客运营所需的许可；此前亿航在中国已有两家持证公司在广州、合肥开展内部日常试运行。
+
+**「影响」** 据 CNBC 报道，斯里兰卡计划于 2027 年上半年在部分地区推出面向游客的空中出租车服务，若按计划落地，当地旅游业将新增一种商业运营的短途出行方式。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://finance.yahoo.com/technology/articles/ehang-reports-third-quarter-2026-080000629.html">EHang Reports Third Quarter 2026 Unaudited Financial Results</a></li>
+<li><a href="https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html">Sri Lanka wants to be the first to fly tourists in air taxis</a></li>
 
 </ul>
 </details>
@@ -455,23 +432,55 @@ rss · CNBC Markets · 12月30日 23:13
 ---
 
 <a id="item-finance-news-3"></a>
-### [预测市场交易者对 2027 年加息幅度看法分歧](https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html) ⭐️ 3.0/10
+### [预测市场交易员对明年加息幅度看法分歧](https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html) ⭐️ 3.0/10
 
-预测市场交易者认为，美联储在 2027 年加息 25、50 或 75 个基点的可能性大致相当。
+预测市场交易员对明年加息幅度看法分歧：加息 25、50 或 75 个基点的概率大致相当。
 
 rss · CNBC Markets · 12月30日 19:47
 
-**「背景」** 据 CNBC 报道，这些押注在 Kalshi 平台上围绕美联储 2027 年的利率决定展开；2026 年 5 月时，交易者已在评估美联储是否会在 2027 年 7 月前加息。
+**「背景」** 据 CNBC 报道，这些押注针对美联储，相关合约在 Kalshi 平台交易；交易员预计顽固通胀可能使美联储在 2027 年继续加息。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html">Prediction market traders are split on rate outlook for 2027</a></li>
-<li><a href="https://www.cnbc.com/2026/05/19/fed-to-hike-when-traders-see-a-rate-increase-coming.html">Fed to hike? When traders see a rate increase coming - CNBC</a></li>
+<li><a href="https://finance.yahoo.com/economy/policy/articles/prediction-traders-split-number-fed-212226221.html?fr=sycsrp_catchall">Prediction Traders Split on Number of Fed Rate Hikes</a></li>
 
 </ul>
 </details>
 
 **标签**: `#monetary policy`, `#interest rates`, `#prediction markets`, `#financial forecasts`
+
+---
+
+## 科技博客
+
+<a id="item-tech-blog-1"></a>
+### [城市污水采样方案的可辨识性与自适应设计](https://arxiv.org/abs/2612.47330) ⭐️ 8.0/10
+
+rss · arXiv q-bio · 12月31日 05:00
+
+**「背景」** 污水处理厂样本只能显示整体排毒量上升，无法判断增排放来自哪个社区。作者以上游采样点、采样日期和混合采样类型的选择为实验设计，并基于安大略省伦敦市 Greenway 集水区 12,756 个节点、234,261 人的水力模型展开分析。
+
+**「方案」** 在旱天，24 小时混合样的对数浓度通过代表性比例取决于各社区排毒量；方案的 Fisher 信息决定其能识别哪些对比。作者发现，污水厂样本无法识别 14 个社区间的任何 13 个对比，即使加上入厂管网，任意采样天数下也至多识别 3 个。面对重尾误差和持续的社区差异，固定方案用 38 个站点日，只有 6%的活动能以 95%置信度指出 14 个社区中的 5 倍热点；采用 2 天周转的自适应选址后，这一比例升至 71%，中位耗时 63 个站点日，且指认正确率为 97%。2 倍或 3 倍热点最多在 33%的活动被发现。结果还依赖尚无数据测定的持久差异对数标准差：文中假设为 0.3，若为 0.8，指认正确率降至 63%。针对最难估计的社区设计，可在 177 个站点日而非 517 个站点日内，使每个社区都被定位到 3 倍以内；实测对数标准差在污水厂为 0.61、上游为 0.83。
+
+**「启示」** 厂级监测在原理上无法提供社区级定位，而基于可辨识性的自适应上游采样能大幅提高热点识别效率与准确率；但其成效仍受尚未测量的持久社区差异制约，因此采样设计必须明确假设并评估最坏情形。
+
+**标签**: `#wastewater surveillance`, `#experimental design`, `#identifiability`, `#adaptive sampling`, `#hydraulic modeling`
+
+---
+
+<a id="item-tech-blog-2"></a>
+### [混合 eTFCE-GRF 加速 pTFCE 并诊断 GRF 校准失效](https://arxiv.org/abs/2603.11344) ⭐️ 8.0/10
+
+rss · arXiv q-bio · 12月31日 05:00
+
+**「背景」** 概率阈值无关聚类增强（pTFCE）通过解析高斯随机场（GRF）推断，避免 TFCE 昂贵的置换检验；但其计算效率以及解析推断在真实脑影像上的校准可靠性仍是关键问题。
+
+**「方案」** 作者提出精确 TFCE-GRF 混合算法（eTFCE-GRF）：在 z\_est=1.3 以上采用延迟偏移的活动根并查集扫描，以下使用累积和查表，在保留 pTFCE 精确 GRF 模型与名义校准的同时消除粗网格伪影，并以 O\(1/n\)收敛到无网格极限√2I。在 1 毫米 T1 加权 IXI 图上，其纯 Python 实现比 C++连通分量 pTFCE 快 43–134 倍，配合 Numba 快 160–235 倍，且与 C++输出吻合至机器精度。跨 13 张 IXI 图，原始 R pTFCE 在 5 张上返回 NaN，并静默漏掉 58,951 个真实年龄检出；把贝叶斯归一化积分限制在\[1.3,∞\)后故障全部消失并与 Python 结果一致。两种解析方法在平稳高斯仿体上均偏保守（FWER 为 1.40%），但同站点 IXI 零假设划分把 5% FWER 推高至 20.5–28.0%（3.5 毫米）和 7.0–9.5%（8 毫米）。作者用诊断和八种情形模拟将膨胀归因于重尾长程自相关（10 毫米处为高斯场的 14–23 倍；模拟 FWER 最高 13.5%，FSL randomise TFCE 为 2.0–7.5%）及平滑度非平稳性。真实年龄数据上其与 FSL 的 Dice 为 0.9856，且 98.7%的混合方法独有检出位于连续聚类边界；作者同时发布 pytfce，并给出区分可靠解析 GRF 区间与需置换或经验校准数据的准则。
+
+**「启示」** 作者据此强调，解析 GRF 推断的实现精度和速度并不保证其在真实影像上的校准，实际应用需依据自相关尾部与平滑非平稳性等诊断，在解析推断、置换检验或经验校准之间作出选择。
+
+**标签**: `#neuroimaging statistics`, `#threshold-free cluster enhancement`, `#Gaussian random fields`, `#algorithm optimization`, `#multiple comparisons`
 
 ---
 {% endraw %}
