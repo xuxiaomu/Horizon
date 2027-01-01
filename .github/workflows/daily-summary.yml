@@ -3,10 +3,9 @@ name: Daily Horizon Summary
 on:
   schedule:
     # GitHub scheduled workflows use UTC (Asia/Shanghai = UTC+8).
-    # 23:30 UTC = 07:30 Beijing time (next day); 03:20 UTC = 11:20 Beijing time.
-    # The 30-minute buffer on the morning run offsets GitHub's usual queue delay.
+    # 23:30 UTC = 07:30 Beijing time (next day).
+    # The 30-minute buffer offsets GitHub's usual schedule queue delay.
     - cron: '30 23 * * *'
-    - cron: '20 3 * * *'
   workflow_dispatch:      # Allow manual trigger
   issues:
     types: [opened]
